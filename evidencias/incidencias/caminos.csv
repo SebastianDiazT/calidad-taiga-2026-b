@@ -1,0 +1,9 @@
+archivo,origen,destino,cambio
+taiga/projects/issues/api.py,160,161,nueva
+taiga/projects/issues/api.py,164,165,nueva
+taiga/projects/issues/api.py,168,169,nueva
+taiga/projects/issues/api.py,172,173,nueva
+taiga/projects/issues/api.py,176,177,nueva
+taiga/projects/issues/signals.py,33,34,nueva
+taiga/projects/issues/signals.py,64,65,nueva
+taiga/projects/issues/signals.py,65,68,nueva

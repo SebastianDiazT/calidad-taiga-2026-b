@@ -1,0 +1,23 @@
+"""Expectativas de la ampliación. El último campo describe la poscondición."""
+CASOS = {
+    "IS01": ("POST", "Alta sin asunto", 400, "Se indica subject y se conserva un solo registro"),
+    "IS02": ("POST", "Alta con asunto vacío", 400, "Se indica subject y se conserva un solo registro"),
+    "IS03": ("PATCH", "Versión negativa", 400, "Se indica version y la fila queda intacta"),
+    "IS04": ("PATCH", "Versión posterior a la guardada", 400, "Se indica version y la fila queda intacta"),
+    "IS05": ("PATCH", "Versión no numérica", 400, "Se indica version y la fila queda intacta"),
+    "IS06": ("PATCH", "Dos ediciones del mismo asunto con la versión inicial", 400, "La primera edición permanece y se señala el conflicto de versión"),
+    "IS07": ("PATCH", "Editar asunto y después estado con la versión inicial", 200, "Se conservan ambas ediciones y la versión avanza dos veces"),
+    "IS08": ("GET", "Referencia y número de proyecto", 200, "Coinciden ID, asunto, estado, proyecto y referencia"),
+    "IS09": ("GET", "Referencia y slug de proyecto", 200, "Coinciden ID, asunto, estado, proyecto y referencia"),
+    "IS10": ("GET", "Consulta por referencia sin ref", 400, "Hay mensaje de error y la fila queda intacta"),
+    "IS11": ("GET", "Consulta por referencia sin proyecto", 400, "Hay mensaje de error y la fila queda intacta"),
+    "IS12": ("PATCH", "Cerrar y reabrir la incidencia", 200, "Se registra el cierre y se elimina la fecha de cierre al reabrir"),
+    "IS13": ("PATCH", "Asignar cinco valores del proyecto", 200, "Las cinco relaciones se guardan y la versión avanza"),
+    "IS14": ("PATCH", "Sprint de otro catálogo de proyecto", 403, "Mensaje sobre sprint y fila intacta"),
+    "IS15": ("PATCH", "Estado de otro catálogo de proyecto", 403, "Mensaje sobre estado y fila intacta"),
+    "IS16": ("PATCH", "Severidad de otro catálogo de proyecto", 403, "Mensaje sobre severidad y fila intacta"),
+    "IS17": ("PATCH", "Prioridad de otro catálogo de proyecto", 403, "Mensaje sobre prioridad y fila intacta"),
+    "IS18": ("PATCH", "Tipo de otro catálogo de proyecto", 403, "Mensaje sobre tipo y fila intacta"),
+    "IS19": ("PATCH", "Cinco relaciones de otro proyecto simultáneas", 403, "Se informa primero el sprint y la fila queda intacta"),
+    "IS20": ("PATCH", "Asignar y retirar el sprint", 200, "La incidencia vuelve a quedar sin sprint"),
+}
