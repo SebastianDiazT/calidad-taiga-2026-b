@@ -1,0 +1,44 @@
+[
+  {
+    "clientes": 1,
+    "pico": 1,
+    "previas": 2,
+    "errores_previas": 0,
+    "medidas": 100,
+    "errores": 0,
+    "media_ms": 184.569,
+    "mediana_ms": 178.694,
+    "p95_ms": 233.264,
+    "max_ms": 291.044,
+    "segundos": 18.477964,
+    "solicitudes_s": 5.412
+  },
+  {
+    "clientes": 5,
+    "pico": 5,
+    "previas": 10,
+    "errores_previas": 0,
+    "medidas": 100,
+    "errores": 0,
+    "media_ms": 310.907,
+    "mediana_ms": 313.056,
+    "p95_ms": 360.69,
+    "max_ms": 468.637,
+    "segundos": 6.375594,
+    "solicitudes_s": 15.685
+  },
+  {
+    "clientes": 10,
+    "pico": 10,
+    "previas": 20,
+    "errores_previas": 0,
+    "medidas": 100,
+    "errores": 0,
+    "media_ms": 660.011,
+    "mediana_ms": 614.44,
+    "p95_ms": 937.079,
+    "max_ms": 958.154,
+    "segundos": 6.728535,
+    "solicitudes_s": 14.862
+  }
+]

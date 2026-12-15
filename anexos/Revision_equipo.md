@@ -8,7 +8,7 @@ El código, los resultados y los informes iniciales se prepararon con asistencia
 |---|---:|---|---|
 | C1 · Caso e impacto | 2 | Informe, p. 2, [análisis funcional](Tamano_funcional.md) y escenarios de este anexo. Necesidad documentada, usuarios, utilidad y escenario económico. | Contrastar la necesidad, el costo y la disposición a pagar si se quiere afirmar viabilidad comercial. |
 | C2 · Modelo y proceso | 2 | Informe, pp. 3 a 5, [plan de calidad](Plan_de_calidad.md), [matriz](../evidencias/integracion/trazabilidad.csv). | Justificar la selección de características, pesos y umbrales. |
-| C3 · Pruebas y mejora | 1 | Informe, pp. 6 a 9, resultados JUnit, [hallazgos](../evidencias/hallazgos.csv), controles y mutaciones. | Reproducir el control del módulo y revisar los resultados con otro integrante. |
+| C3 · Pruebas y mejora | 1 | Informe, pp. 6 a 9 y 11 a 12, resultados JUnit, [hallazgos](../evidencias/hallazgos.csv), [refactorización](Refactor.md) y [carga](Carga.md). | Reproducir el control del módulo y revisar los resultados con otro integrante. |
 | C4 · Propuesta de artículo | 2 | [Estudio de mutaciones](../Articulo.pdf), pp. 1 y 2. | Verificar las referencias y adaptar el formato si el profesor entregó una plantilla. |
 | C5 · Aplicación y documentación | 1 | [Tablero](../Tablero.html), código fijado, scripts y [guía de ejecución](../README.md). | Ensayar la reproducción en el equipo que se usará en la defensa. |
 | C6 · Contribución | 4 | Evidencia nueva y trazable de cada integrante. | Registrar los archivos modificados, la medición y la revisión con fecha real. |
@@ -24,7 +24,7 @@ Se propone una responsabilidad por módulo para organizar la revisión. Los nomb
 | Integrante | Módulo sugerido | Comprobación posible | Evidencia personal |
 |---|---|---|---|
 | Ccorimanya Zamata José Luis | Tareas | Recalcular CC y Halstead del selector. Documentar el cambio de 111 a 114 ramas y demostrar la consulta por referencia. | Sin registrar |
-| Diaz Ticona Sebastian | Incidencias | Reproducir el caso del propietario sin elementos. Explicar cómo se puede ganar y perder una rama sin que cambie el total de 73. | Sin registrar |
+| Diaz Ticona Sebastian | Incidencias | [Contrastar las ediciones IS06 e IS07](Sebastian.md), demostrar la persistencia tras un rechazo y explicar las ocho ramas que se añadieron el 15 de diciembre. | Pruebas disponibles. Pendiente el análisis personal en Revision_personal.cmd. |
 | Soncco Mamani Max Junior | Historias | Reconstruir el p95 con las 50 observaciones, revisar el caso de cierre con tareas mixtas y contrastar el CSV tras el cambio de estado. | Sin registrar |
 
 Para dejar una contribución técnica propia, el [guion](Sustentacion.md) propone una entrada adicional distinta para cada módulo. Hacer la modificación en una copia, guardar su diferencia y salida, y explicar qué comportamiento quedó verificado. Los resultados publicados en el informe deben conservar su identificación original.

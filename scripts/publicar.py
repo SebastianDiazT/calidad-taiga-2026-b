@@ -124,7 +124,8 @@ def end():
     print(doc,numero,round(y))
     if y>779: raise ValueError(f"Contenido excedido en página {numero}: {y}")
     box(M,791,T,.6,line)
-    label(M,810,"TAIGA    /    ac6755f     ·     Ingeniería de Sistemas     ·     14 de diciembre de 2026",8.3,"Head",slate)
+    dia = 15 if doc=="INFORME FINAL" else 14
+    label(M,810,f"TAIGA    /    ac6755f     ·     Ingeniería de Sistemas     ·     {dia} de diciembre de 2026",8.3,"Head",slate)
     label(W-M,810,f"{numero:02}",10,"Bold",teal,True)
     c.showPage()
 def stocks():
@@ -202,7 +203,7 @@ def informe():
         ["Pruebas de integración",f"{a['aprobadas']} de {a['pruebas']} pruebas aprobadas en la ejecución ampliada. Se comprobaron {a['cumplidos']} de {a['requisitos']} requisitos con éxito."],
         ["Ramas en los tres paquetes",f"{a['cubiertas_antes']} de {a['ramas']} en la referencia y {a['cubiertas_despues']} de {a['ramas']} con los nuevos casos."],
         ["Detección de cambios", "La suite aislada ampliada detectó 32/32 mutaciones dirigidas. El control detectó 29/32 con igual cobertura de ramas."]],[30,70],9.55)
-    note("Decisión técnica","Conservar las consultas por identificador y por referencia en la regresión. Revisar primero los filtros de incidencias y la exportación de historias. Las mediciones se limitan al corte estudiado y al entorno local.")
+    note("Decisión técnica","Conservar ambos modos de consulta. En la ampliación de incidencias, las 77 pruebas pasaron en el original y en la variante que redujo la complejidad de 11 a 4. Las páginas 11 y 12 explican el cambio y la demora observada con diez clientes.")
     end()
     start("01   /   Caso y alcance","¿Qué conviene verificar antes de una actualización?","Una persona que coordina el trabajo necesita que el estado guardado coincida con la ficha consultada, los recuentos del tablero y la exportación.")
     h("Usuarios y evidencia de la necesidad")
@@ -359,9 +360,53 @@ def informe():
         ("[11]","Taiga. Deployment &amp; pricing options. Servicios de soporte y mantenimiento para instalaciones propias.","https://taiga.io/deployment-pricing-options/")])
     paragraph("Las mediciones principales se realizaron el 13 de diciembre de 2026. Los controles de propietarios y coherencia y la consulta de las fuentes 9 a 11 corresponden al día 14. Los títulos de las fuentes web son enlaces.",9.1,13)
     end()
+    informe_incidencias()
     c.save()
 
+def informe_incidencias():
+    global y
+    ext=load("incidencias/resumen.json")
+    ref=load("refactor/resumen.json")
+    carga=load("carga/resumen.json")
+    start("10   /   Incidencias     •     15 de diciembre","Integración y control de las ediciones",
+          "Diaz Ticona Sebastian   /   Área de sustentación · Calidad funcional de la API de incidencias")
+    paragraph("Una incidencia puede recibir cambios desde dos fichas abiertas. La prueba comprueba si el sistema conserva el trabajo ya guardado. Cada caso compara la respuesta HTTP y los datos persistidos en PostgreSQL. El módulo se midió de nuevo por separado, con 11 archivos y la misma revisión del backend.")
+    h("De 55 a 77 pruebas sobre el código original")
+    paragraph("Se repitieron 49 casos de Taiga y seis de la matriz inicial. Se incorporaron los dos controles de propietarios y coherencia y 20 casos nuevos. Los mismos 77 se ejecutaron sobre una copia con un único método refactorizado. Las tres ejecuciones comparten casos y se informan por separado de las 188 pruebas del estudio general.")
+    filas=[["Código y pruebas","Aprobadas","Sentencias","Ramas","Cobertura de ramas"]]
+    for k,titulo in [("base","Original · referencia"),("ampliada","Original · ampliada"),("variante","Variante · ampliada")]:
+        f=ext["fases"][k]
+        filas.append([titulo,f"{f['aprobadas']} / {f['pruebas']}",f"{f['sentencias_cubiertas']} / {f['sentencias']}",f"{f['ramas_cubiertas']} / {f['ramas']}",n(f["cobertura_pct"],2)+" %"])
+    table(filas,[27,16,17,15,25])
+    paragraph(f"La cobertura del original aumentó {n(ext['variacion_pp'],2)} puntos porcentuales. Las ocho ramas adicionales incluyen cinco validaciones de relaciones de proyecto y tres caminos de cierre y sprint. La referencia de hoy cubrió 74 ramas. La ejecución conjunta del día 13 cubrió 73. No se aisló la causa de esa diferencia.")
+    h("Qué debe ocurrir cuando se guarda una incidencia")
+    table([["Casos","Situación","Criterio que se comprobó"],
+      ["IS01–05","Alta incompleta o versión inválida","HTTP 400. El dato persiste sin alteración o se evita un alta adicional."],
+      ["IS06–07","Dos ediciones con la misma versión","Se rechaza repetir el cambio de asunto. Se conserva el asunto si la otra edición solo modifica el estado."],
+      ["IS08–11","Consulta por referencia","Se puede usar el número o el slug del proyecto. Una consulta incompleta se rechaza."],
+      ["IS12","Cierre y reapertura","La fecha de cierre se asigna y se borra al reabrir."],
+      ["IS13–20","Relaciones de la incidencia","Se aceptan catálogos propios y se rechazan los ajenos. Se mantiene el orden de los mensajes. Se puede retirar el sprint."]],[14,32,54],9.1,5)
+    note("Decisión de aceptación","Las dos versiones cumplieron los 20 casos nuevos. Un rechazo esperado cuenta como acierto si también deja los datos en el estado previsto. Incidencias.html permite consultar cada requisito y su evidencia en los XML.")
+    end()
+    start("11   /   Mejora y carga","Una regla para cinco validaciones",
+          "Se comparó una variante desechable de IssueViewSet.pre_conditions_on_save con la fuente original de Taiga. El repositorio de origen quedó intacto.")
+    paragraph("El método verifica sprint, estado, severidad, prioridad y tipo. La variante recorre una tabla ordenada de campos y mensajes en lugar de mantener cinco condiciones repetidas. Si encuentra una discrepancia devuelve el mensaje de la primera relación inválida. Si todos los valores son válidos continúa la validación heredada.")
+    table([["Indicador","Original","Variante","Decisión"],
+      ["Complejidad del método",str(ref["original"]["cc"]),str(ref["variante"]["cc"]),"Queda por debajo del umbral de revisión de 10."],
+      ["Líneas del método","17","13","Conservar el orden y la traducción de los mensajes."],
+      ["Pruebas de la API","77 / 77","77 / 77","Sin regresiones observadas en este conjunto."],
+      ["Ramas pendientes","34 de 116","34 de 110","Al cambiar el código cambia el denominador."]],[29,16,16,39],9.2)
+    paragraph("En un ensayo separado, cada relación podía faltar, pertenecer al proyecto o pertenecer a otro. Se contrastaron las 3⁵ = 243 combinaciones con una regla independiente. En ambas versiones, 32 continuaron y 211 se rechazaron con el mensaje previsto. Los nombres de campo dinámicos exigen atención al renombrarlos.")
+    h("Rendimiento bajo lecturas simultáneas")
+    paragraph("Cada nivel envió 100 consultas HTTP locales a la misma ficha de prueba. Se usaron sesiones independientes de una cuenta sintética. Se descartaron 32 calentamientos. El p95 es la duración en la posición 95 de cada serie ordenada.")
+    table([["Clientes","Correctas","Mediana","p95","GET por segundo"]]+[
+        [str(t["clientes"]),str(t["medidas"]-t["errores"])+" / 100",n(t["mediana_ms"],2)+" ms",n(t["p95_ms"],2)+" ms",n(t["solicitudes_s"],2)] for t in carga],[16,18,22,19,25],9.15)
+    paragraph("Al pasar de cinco a diez clientes, el p95 se multiplicó por 2,60 y la tasa de servicio disminuyó. El servidor y el generador de carga compartieron el equipo. La prueba local usó una ronda por nivel. El umbral de 250 ms de la página 7 corresponde a otro protocolo, con el cliente interno y sin conexiones HTTP.")
+    note("Recomendación","Mantener los 77 casos y presentar el cambio a revisión. Antes de estimar capacidad, repetir con varias cuentas y datos, alternar el orden de carga y medir tiempos de base de datos. Los anexos Refactor.md y Carga.md documentan las mediciones.")
+    end()
+
 if __name__ == "__main__":
-    articulo()
+    if "--solo-informe" not in sys.argv:
+        articulo()
     if "--solo-articulo" not in sys.argv:
         informe()

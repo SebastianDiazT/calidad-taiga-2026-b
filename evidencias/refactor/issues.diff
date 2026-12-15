@@ -1,0 +1,48 @@
+--- a/taiga/projects/issues/api.py
++++ b/taiga/projects/issues/api.py
+@@ -6,7 +6,7 @@
+ # Copyright (c) 2021-present Kaleidos INC
+ 
+ #
+-from django.utils.translation import gettext as _
++from django.utils.translation import gettext as _, gettext_noop
+ from django.http import HttpResponse
+ 
+ from taiga.base import filters
+@@ -157,25 +157,17 @@
+         super().pre_save(obj)
+ 
+     def pre_conditions_on_save(self, obj):
+-        if obj.milestone and obj.milestone.project != obj.project:
+-            raise exc.PermissionDenied(_("You don't have permissions to set this sprint "
+-                                         "to this issue."))
+-
+-        if obj.status and obj.status.project != obj.project:
+-            raise exc.PermissionDenied(_("You don't have permissions to set this status "
+-                                         "to this issue."))
+-
+-        if obj.severity and obj.severity.project != obj.project:
+-            raise exc.PermissionDenied(_("You don't have permissions to set this severity "
+-                                         "to this issue."))
+-
+-        if obj.priority and obj.priority.project != obj.project:
+-            raise exc.PermissionDenied(_("You don't have permissions to set this priority "
+-                                         "to this issue."))
+-
+-        if obj.type and obj.type.project != obj.project:
+-            raise exc.PermissionDenied(_("You don't have permissions to set this type "
+-                                         "to this issue."))
++        checks = (
++            ("milestone", gettext_noop("You don't have permissions to set this sprint to this issue.")),
++            ("status", gettext_noop("You don't have permissions to set this status to this issue.")),
++            ("severity", gettext_noop("You don't have permissions to set this severity to this issue.")),
++            ("priority", gettext_noop("You don't have permissions to set this priority to this issue.")),
++            ("type", gettext_noop("You don't have permissions to set this type to this issue.")),
++        )
++        for field, message in checks:
++            relation = getattr(obj, field)
++            if relation and relation.project != obj.project:
++                raise exc.PermissionDenied(_(message))
+ 
+         super().pre_conditions_on_save(obj)
+ 

@@ -1,0 +1,76 @@
+{
+  "incidencia": 1,
+  "estado": "Cerrada",
+  "version": 2,
+  "registros": [
+    {
+      "caso": "I-01",
+      "accion": "Crear incidencia",
+      "metodo": "POST",
+      "ruta": "/api/v1/issues",
+      "esperado": 201,
+      "observado": 201,
+      "regla": "Guardar el asunto y asignar el estado inicial.",
+      "evidencia": "#1 · Revisión, equipo de calidad · versión 1",
+      "cumple": true
+    },
+    {
+      "caso": "I-02",
+      "accion": "Consultar ficha",
+      "metodo": "GET",
+      "ruta": "/api/v1/issues/1",
+      "esperado": 200,
+      "observado": 200,
+      "regla": "Recuperar la misma incidencia y su versión.",
+      "evidencia": "#1 · estado 1 · versión 1",
+      "cumple": true
+    },
+    {
+      "caso": "I-06",
+      "accion": "Omitir versión",
+      "metodo": "PATCH",
+      "ruta": "/api/v1/issues/1",
+      "esperado": 400,
+      "observado": 400,
+      "regla": "Rechazar la edición sin modificar la incidencia.",
+      "evidencia": "Campo version exigido · GET 200 · estado 1 · versión 1",
+      "cumple": true
+    },
+    {
+      "caso": "I-03",
+      "accion": "Cambiar estado",
+      "metodo": "PATCH",
+      "ruta": "/api/v1/issues/1",
+      "esperado": 200,
+      "observado": 200,
+      "regla": "Cerrar la incidencia y recuperar una versión mayor.",
+      "evidencia": "GET 200 · estado 2 · versión 1 → 2",
+      "cumple": true
+    },
+    {
+      "caso": "I-05",
+      "accion": "Verificar filtros",
+      "metodo": "GET",
+      "ruta": "/api/v1/issues/filters_data",
+      "esperado": 200,
+      "observado": 200,
+      "regla": "Contar cero incidencias abiertas y una cerrada.",
+      "evidencia": "Abiertas 0 · Cerradas 1",
+      "cumple": true
+    },
+    {
+      "caso": "I-04",
+      "accion": "Exportar CSV",
+      "metodo": "GET",
+      "ruta": "/api/v1/issues/csv",
+      "esperado": 200,
+      "observado": 200,
+      "regla": "Comprobar el estado final, la coma y la tilde del asunto.",
+      "evidencia": "1 fila · Revisión, equipo de calidad · Cerrada",
+      "cumple": true
+    }
+  ],
+  "csv": "id,subject,status\r\n1,\"Revisión, equipo de calidad\",Cerrada\r\n",
+  "error": false,
+  "commit": "ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3"
+}

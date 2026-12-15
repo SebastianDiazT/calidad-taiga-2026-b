@@ -1,0 +1,39 @@
+{
+  "commit": "ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3",
+  "fases": {
+    "base": {
+      "pruebas": 55,
+      "aprobadas": 55,
+      "sentencias_cubiertas": 541,
+      "sentencias": 628,
+      "ramas_cubiertas": 74,
+      "ramas": 116,
+      "cobertura_pct": 63.7931
+    },
+    "ampliada": {
+      "pruebas": 77,
+      "aprobadas": 77,
+      "sentencias_cubiertas": 549,
+      "sentencias": 628,
+      "ramas_cubiertas": 82,
+      "ramas": 116,
+      "cobertura_pct": 70.6897
+    },
+    "variante": {
+      "pruebas": 77,
+      "aprobadas": 77,
+      "sentencias_cubiertas": 544,
+      "sentencias": 623,
+      "ramas_cubiertas": 76,
+      "ramas": 110,
+      "cobertura_pct": 69.0909
+    }
+  },
+  "nuevos": 20,
+  "controles": 2,
+  "ramas_nuevas": 8,
+  "ramas_ausentes": 0,
+  "variacion_pp": 6.8966,
+  "regresiones": 0,
+  "http_correctos": 20
+}
