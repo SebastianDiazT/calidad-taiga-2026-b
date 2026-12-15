@@ -51,6 +51,9 @@ def datos():
                         recuperadas.append(modulo)
             if sorted(recuperadas) == ["issues", "tasks"]:
                 salida["control"] = recuperadas
+    aporte = RAIZ / "aportes" / "max" / "evidencia" / "resumen.json"
+    if aporte.is_file():
+        salida["simultaneas"] = json.loads(aporte.read_text(encoding="utf-8"))
     return json.dumps(salida, ensure_ascii=False, allow_nan=False).replace("<", "\\u003c")
 
 
@@ -340,6 +343,26 @@ function structure(s){
  <p>LOC cuenta líneas con código más líneas exclusivamente de comentario. Las líneas en blanco se excluyen y las cadenas de documentación se cuentan como código. La complejidad considera las decisiones por función o método, sin duplicar las clases.</p></details>
  ${evidence("Radon y análisis sintáctico",[["evidencias/estaticas/funciones.csv","Funciones"],["evidencias/estaticas/archivos.csv","Archivos"],["evidencias/estaticas/resumen.json","Resumen"],["anexos/Metodo_estatico.md","Método"]])}`;
 }
+function simultaneas(d){
+ const e=d.ediciones,m=d.mutantes,g=d.regresion;
+ const k=(v,modo,campos,mod=scope)=>e[v]?.[modo]?.[campos]?.[mod]||{};
+ const o=k('original','simultaneo','distintos'),c=k('corregida','simultaneo','distintos');
+ const q=scope==='total'?m.total:m.modulos[scope];
+ const fila=(nombre,modo,campos)=>{
+  const a=k('original',modo,campos),b=k('corregida',modo,campos);
+  return `<tr><td>${nombre}</td><td>${counts(a.con_perdida,a.repeticiones)}</td><td>${counts(b.con_perdida,b.repeticiones)}</td></tr>`;
+ };
+ return `<p class="copy">Una persona cambia el asunto y otra la descripción del mismo elemento. Taiga acepta ambas ediciones, por lo que deberían conservarse las dos.</p>
+ <div class="table"><table><thead><tr><th>Repeticiones en las que se perdió un cambio aceptado</th><th scope="col">Taiga original</th><th scope="col">Con la corrección</th></tr></thead><tbody>
+ ${fila('Una edición tras otra, campos distintos','secuencial','distintos')}
+ ${fila('A la vez, campos distintos','simultaneo','distintos')}
+ ${fila('A la vez, mismo campo','simultaneo','mismo')}
+ </tbody></table></div>
+ <div class="insight"><p><strong>A la vez y en campos distintos, se perdió un cambio en ${counts(o.con_perdida,o.repeticiones)} repeticiones.</strong> Con la corrección propuesta, en ${counts(c.con_perdida,c.repeticiones)}. La vista lee el elemento antes de entrar al bloqueo y después guarda todos los campos de esa copia.</p></div>
+ ${pair('Detección de mutantes generados por reglas',q.detectados.ampliada,q.mutantes,q.detectados.ampliada_mas_nuevos,q.mutantes,'inicial con los casos del estudio, final con los casos nuevos')}
+ <p class="note">La regresión usa ${fmt(g.pruebas)} pruebas originales de Taiga. Pasan ${fmt(g.aprobadas_original)} sobre el código original y ${fmt(g.aprobadas_corregida)} sobre la copia corregida. Ensayo local con dos hilos que empiezan juntos. No estima la frecuencia en uso real. Estos resultados son posteriores al informe y no modifican sus cifras.</p>
+ ${evidence('Aporte de ediciones simultáneas',[['aportes/max/README.md','Método'],['aportes/max/evidencia/ediciones_original.csv','Original'],['aportes/max/evidencia/ediciones_corregida.csv','Corregida'],['aportes/max/correccion.patch','Corrección'],['aportes/max/evidencia/mutantes_automaticos.csv','Mutantes']])}`;
+}
 function section(n,title,body,subtitle){
  return `<section class="section"><div class="subhead">${n} &nbsp; / &nbsp; ${names[scope]}</div>
  <div class="heading"><h2>${title}</h2>${subtitle||''}</div>${body}</section>`;
@@ -363,7 +386,8 @@ function render(){
  <div id="pagina2">
  ${section("04","Cobertura y tiempos de integración",integration(i),i?legend:'')}
  ${section("05","¿Dónde conviene revisar el código?",structure(s))}
- </div>`;
+ </div>
+ ${raw.simultaneas?section("06","¿Qué pasa si dos personas editan a la vez?",simultaneas(raw.simultaneas)):''}`;
  if($('metodo'))$('metodo').open=Boolean(open);
  if($('ref'))$('ref').onclick=()=>{sinRef=!sinRef;render();$('ref').focus({preventScroll:true})};
  activar(0);

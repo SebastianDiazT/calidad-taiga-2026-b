@@ -1,0 +1,70 @@
+{
+  "commit": "ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3",
+  "modulos": {
+    "tasks": {
+      "mutantes": 37,
+      "casos": {
+        "base": 4,
+        "sin_by_ref": 14,
+        "ampliada": 15,
+        "ampliada_mas_nuevos": 18
+      },
+      "detectados": {
+        "base": 21,
+        "sin_by_ref": 31,
+        "ampliada": 32,
+        "ampliada_mas_nuevos": 36
+      }
+    },
+    "issues": {
+      "mutantes": 41,
+      "casos": {
+        "base": 4,
+        "sin_by_ref": 15,
+        "ampliada": 16,
+        "ampliada_mas_nuevos": 20
+      },
+      "detectados": {
+        "base": 24,
+        "sin_by_ref": 35,
+        "ampliada": 36,
+        "ampliada_mas_nuevos": 40
+      }
+    },
+    "userstories": {
+      "mutantes": 40,
+      "casos": {
+        "base": 4,
+        "sin_by_ref": 18,
+        "ampliada": 19,
+        "ampliada_mas_nuevos": 21
+      },
+      "detectados": {
+        "base": 21,
+        "sin_by_ref": 36,
+        "ampliada": 37,
+        "ampliada_mas_nuevos": 39
+      }
+    }
+  },
+  "total": {
+    "mutantes": 118,
+    "casos": {
+      "base": 12,
+      "sin_by_ref": 47,
+      "ampliada": 50,
+      "ampliada_mas_nuevos": 59
+    },
+    "detectados": {
+      "base": 66,
+      "sin_by_ref": 102,
+      "ampliada": 105,
+      "ampliada_mas_nuevos": 115
+    }
+  },
+  "supervivientes_finales": [
+    "MA-T-37",
+    "MA-I-41",
+    "MA-U-34"
+  ]
+}

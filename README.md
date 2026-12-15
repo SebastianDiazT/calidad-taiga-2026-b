@@ -13,9 +13,10 @@ Descomprimir el ZIP completo en una carpeta de ruta corta, por ejemplo `C:\CaS`.
 - [Plan de calidad](anexos/Plan_de_calidad.md) y [trazabilidad](evidencias/integracion/trazabilidad.csv). Criterios de aceptación y 18 casos con su resultado.
 - [Método estático](anexos/Metodo_estatico.md), [tamaño funcional](anexos/Tamano_funcional.md) y [ensayo aislado](anexos/Pruebas_aisladas.md). Definiciones, fórmulas, selección y límites.
 - [Hallazgos](evidencias/hallazgos.csv) y [lectura de la integración](anexos/Integracion.md). Diferencias entre ejecuciones y controles independientes.
+- [Aporte de ediciones simultáneas y mutantes automáticos](aportes/max/README.md). Estudio posterior al informe, con su corrección propuesta. Se presenta aparte de las cifras originales.
 - [Guion de sustentación](anexos/Sustentacion.md) y [revisión del equipo](anexos/Revision_equipo.md). Preparación individual y validaciones que requieren personas.
 
-**Demostración de dos minutos.** En el tablero, activar «Modo sustentación». Usar las flechas para pasar por los cinco temas, 0 para el total y 1, 2 o 3 para los módulos. En el experimento de mutaciones pulsar «Ver sin by_ref». La cobertura permanece en 58/58 y la detección baja de 32/32 a 29/32. Restablecer las pruebas. Pasar a la integración para contrastar ese experimento con las 358/596 ramas cubiertas en los paquetes completos. Esc sale de la presentación.
+**Demostración de dos minutos.** En el tablero, activar «Modo sustentación». Usar las flechas para pasar por los seis temas, 0 para el total y 1, 2 o 3 para los módulos. En el experimento de mutaciones pulsar «Ver sin by_ref». La cobertura permanece en 58/58 y la detección baja de 32/32 a 29/32. Restablecer las pruebas. Pasar a la integración para contrastar ese experimento con las 358/596 ramas cubiertas en los paquetes completos. Esc sale de la presentación.
 
 ## Qué se evaluó
 
