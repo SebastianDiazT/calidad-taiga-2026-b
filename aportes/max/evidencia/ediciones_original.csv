@@ -1,0 +1,541 @@
+variante,modo,campos,modulo,repeticion,http_a,http_b,asunto_final,descripcion_final,version_inicial,version_final,cambios_perdidos
+original,secuencial,distintos,tasks,1,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,2,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,3,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,4,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,5,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,6,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,7,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,8,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,9,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,10,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,11,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,12,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,13,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,14,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,15,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,16,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,17,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,18,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,19,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,20,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,21,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,22,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,23,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,24,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,25,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,26,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,27,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,28,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,29,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,tasks,30,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,1,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,2,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,3,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,4,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,5,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,6,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,7,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,8,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,9,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,10,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,11,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,12,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,13,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,14,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,15,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,16,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,17,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,18,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,19,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,20,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,21,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,22,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,23,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,24,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,25,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,26,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,27,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,28,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,29,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,issues,30,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,1,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,2,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,3,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,4,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,5,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,6,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,7,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,8,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,9,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,10,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,11,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,12,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,13,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,14,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,15,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,16,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,17,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,18,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,19,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,20,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,21,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,22,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,23,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,24,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,25,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,26,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,27,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,28,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,29,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,distintos,userstories,30,200,200,cambio de A,cambio de B,1,3,0
+original,secuencial,mismo,tasks,1,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,2,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,3,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,4,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,5,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,6,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,7,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,8,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,9,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,10,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,11,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,12,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,13,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,14,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,15,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,16,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,17,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,18,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,19,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,20,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,21,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,22,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,23,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,24,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,25,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,26,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,27,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,28,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,29,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,tasks,30,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,1,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,2,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,3,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,4,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,5,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,6,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,7,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,8,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,9,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,10,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,11,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,12,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,13,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,14,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,15,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,16,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,17,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,18,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,19,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,20,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,21,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,22,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,23,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,24,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,25,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,26,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,27,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,28,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,29,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,issues,30,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,1,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,2,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,3,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,4,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,5,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,6,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,7,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,8,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,9,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,10,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,11,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,12,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,13,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,14,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,15,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,16,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,17,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,18,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,19,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,20,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,21,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,22,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,23,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,24,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,25,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,26,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,27,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,28,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,29,200,400,cambio de A,inicial,1,2,0
+original,secuencial,mismo,userstories,30,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,distintos,tasks,1,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,2,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,3,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,4,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,5,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,6,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,7,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,simultaneo,distintos,tasks,8,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,9,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,10,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,11,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,12,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,13,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,14,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,15,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,16,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,17,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,18,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,19,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,simultaneo,distintos,tasks,20,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,21,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,simultaneo,distintos,tasks,22,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,23,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,24,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,25,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,26,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,27,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,28,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,29,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,tasks,30,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,1,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,2,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,3,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,4,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,5,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,6,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,7,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,8,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,9,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,simultaneo,distintos,issues,10,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,11,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,simultaneo,distintos,issues,12,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,13,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,14,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,15,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,16,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,17,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,18,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,simultaneo,distintos,issues,19,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,20,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,21,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,22,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,23,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,24,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,25,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,simultaneo,distintos,issues,26,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,27,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,28,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,29,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,issues,30,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,1,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,2,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,3,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,4,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,5,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,6,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,7,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,8,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,simultaneo,distintos,userstories,9,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,10,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,11,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,12,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,13,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,14,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,15,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,16,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,17,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,18,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,19,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,simultaneo,distintos,userstories,20,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,simultaneo,distintos,userstories,21,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,22,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,23,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,24,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,25,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,26,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,27,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,28,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,29,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,distintos,userstories,30,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,mismo,tasks,1,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,2,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,3,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,4,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,5,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,tasks,6,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,7,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,8,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,9,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,10,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,tasks,11,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,12,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,13,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,14,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,15,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,tasks,16,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,17,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,18,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,19,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,20,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,21,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,22,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,23,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,24,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,25,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,26,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,27,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,28,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,29,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,tasks,30,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,1,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,2,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,3,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,issues,4,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,5,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,6,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,issues,7,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,8,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,9,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,10,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,issues,11,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,12,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,13,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,14,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,mismo,issues,15,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,16,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,17,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,mismo,issues,18,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,19,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,20,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,21,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,22,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,23,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,24,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,issues,25,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,issues,26,200,200,cambio de A,inicial,1,3,1
+original,simultaneo,mismo,issues,27,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,28,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,29,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,issues,30,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,1,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,2,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,userstories,3,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,4,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,5,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,6,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,7,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,8,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,userstories,9,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,10,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,11,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,12,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,13,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,14,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,15,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,16,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,17,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,18,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,userstories,19,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,20,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,userstories,21,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,22,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,23,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,userstories,24,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,25,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,26,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,27,200,400,cambio de A,inicial,1,2,0
+original,simultaneo,mismo,userstories,28,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,29,400,200,cambio de B,inicial,1,2,0
+original,simultaneo,mismo,userstories,30,400,200,cambio de B,inicial,1,2,0
+original,forzado,distintos,tasks,1,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,2,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,tasks,3,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,4,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,5,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,6,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,tasks,7,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,8,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,tasks,9,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,10,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,11,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,12,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,13,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,14,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,15,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,16,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,17,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,tasks,18,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,19,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,20,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,21,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,22,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,23,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,24,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,25,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,26,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,tasks,27,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,28,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,tasks,29,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,tasks,30,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,1,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,2,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,3,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,4,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,5,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,6,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,7,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,issues,8,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,issues,9,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,issues,10,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,11,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,12,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,13,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,14,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,15,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,issues,16,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,17,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,18,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,19,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,issues,20,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,issues,21,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,issues,22,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,23,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,24,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,25,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,issues,26,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,27,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,28,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,29,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,issues,30,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,1,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,2,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,3,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,4,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,5,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,6,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,userstories,7,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,8,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,9,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,10,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,11,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,userstories,12,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,13,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,14,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,15,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,16,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,17,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,18,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,19,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,20,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,21,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,22,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,23,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,userstories,24,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,25,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,userstories,26,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,27,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,distintos,userstories,28,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,userstories,29,200,200,cambio de A,inicial,1,3,1
+original,forzado,distintos,userstories,30,200,200,"Revisión, equipo de calidad",cambio de B,1,3,1
+original,forzado,mismo,tasks,1,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,2,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,3,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,4,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,5,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,6,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,7,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,8,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,tasks,9,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,10,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,11,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,12,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,13,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,14,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,15,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,16,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,17,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,18,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,19,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,20,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,21,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,tasks,22,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,23,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,tasks,24,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,25,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,26,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,27,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,tasks,28,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,tasks,29,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,tasks,30,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,1,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,issues,2,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,3,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,4,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,5,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,6,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,7,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,issues,8,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,9,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,10,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,11,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,12,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,13,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,14,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,15,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,16,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,17,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,18,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,19,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,issues,20,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,21,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,22,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,issues,23,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,issues,24,200,200,cambio de B,inicial,1,3,1
+original,forzado,mismo,issues,25,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,26,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,27,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,28,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,29,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,issues,30,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,1,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,2,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,3,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,userstories,4,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,5,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,6,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,7,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,userstories,8,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,9,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,10,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,11,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,12,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,13,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,14,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,userstories,15,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,16,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,userstories,17,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,18,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,19,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,20,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,21,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,22,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,23,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,24,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,userstories,25,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,26,400,200,cambio de B,inicial,1,2,0
+original,forzado,mismo,userstories,27,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,28,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,29,200,400,cambio de A,inicial,1,2,0
+original,forzado,mismo,userstories,30,200,400,cambio de A,inicial,1,2,0
