@@ -1,0 +1,6 @@
+* -text
+*.pdf binary
+*.zip binary
+*.py diff=python
+*.md diff=markdown
+

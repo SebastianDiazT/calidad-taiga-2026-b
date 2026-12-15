@@ -1,0 +1,15 @@
+﻿id,factor,valor,justificacion,referencias
+F1,Copias de seguridad y recuperación fiables,0,Fuera del escenario de operaciones unitarias. No se presupone ningún objetivo de recuperación.,ALT CON CAM
+F2,Comunicación de datos,5,Las nueve operaciones requieren intercambio entre el cliente y la API.,MAP RUT
+F3,Funciones distribuidas,1,"Hay soporte asíncrono opcional, desactivado en la configuración común. No se presupone un clúster.",ASY
+F4,Rendimiento,2,La lectura de detalle incluye carga de relaciones con select_related. No se conoce un objetivo de latencia.,TV IV HV
+F5,Configuración muy usada,0,No se ha definido saturación ni una carga de producción para esta estimación.,ARR
+F6,Entrada interactiva de datos,4,Seis operaciones permiten a la persona registrar o modificar datos. Se supone un cliente interactivo.,ALT CAM
+F7,Facilidad operativa,2,El arranque automatiza migraciones y carga de plantillas. Se desconoce el esfuerzo real de operación.,ARR
+F8,Actualización interactiva,5,Guardar cambios de estado con control de versiones es central para el flujo.,VER CAM
+F9,Interfaces complejas,2,La vista de detalle combina datos principales y del estado. No se incluyen paneles ni integraciones externas.,EST TS IS HS
+F10,Procesamiento complejo,3,"Hay reglas de proyecto, valores predeterminados y comparación de campos en ediciones concurrentes.",VER TV IV HV
+F11,Reusabilidad,4,Los tres recursos comparten operaciones y componentes de serialización.,API TV IV HV EST
+F12,Facilidad de instalación,2,Existen instrucciones para construir una imagen y arrancar el servicio. No se ha cronometrado la instalación.,INS ARR
+F13,Múltiples sitios,0,El escenario presupone una sola instalación. No se requieren sedes coordinadas.,ARR
+F14,Facilidad de cambios,3,Los proyectos pueden configurar estados y valores por defecto. Se conserva lógica específica por recurso.,CFG CAT TV IV HV

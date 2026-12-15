@@ -1,0 +1,19 @@
+{
+  "commit": "ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3",
+  "alcance": "Alta, detalle y cambio de estado de tareas, incidencias e historias de usuario",
+  "naturaleza": "Estimación manual de la proyección funcional. No es un conteo integral del producto.",
+  "transacciones": 9,
+  "ficheros": 4,
+  "ufc": 53,
+  "suma_fi": 33,
+  "tcf": 0.98,
+  "pf": 51.94,
+  "ufc_por_modulo": {
+    "tasks": 15,
+    "issues": 16,
+    "userstories": 15,
+    "compartido": 7
+  },
+  "sensibilidad_fi_menos_uno": 46.11,
+  "sensibilidad_fi_mas_uno": 58.3
+}

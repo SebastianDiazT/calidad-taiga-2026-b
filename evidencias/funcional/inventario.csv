@@ -1,0 +1,14 @@
+﻿id,modulo,funcion,tipo,det,campos,unidad,cantidad,grupos,complejidad,peso_ufc,referencias
+T-A,tasks,Alta de tarea,EE,4,project | subject | description | status,FTR,2,T-D | P-D,simple,3,TM TV TT ALT CFG
+T-Q,tasks,Consulta de tarea,CE,8,id | ref | project | subject | description | status | version | status_extra_info.name,FTR,2,T-D | P-D,medio,4,TS TV EST CON
+T-C,tasks,Cambio de estado de tarea,EE,3,id | status | version,FTR,2,T-D | P-D,simple,3,TM TV VER CAM
+T-D,tasks,Ficha de tarea,FI,7,id | ref | project | subject | description | status | version,RET,1,tarea,simple,5,TM TS VER
+I-A,issues,Alta de incidencia,EE,7,project | subject | description | status | type | priority | severity,FTR,2,I-D | P-D,medio,4,IM IV IT ALT CFG
+I-Q,issues,Consulta de incidencia,CE,11,id | ref | project | subject | description | status | type | priority | severity | version | status_extra_info.name,FTR,2,I-D | P-D,medio,4,IS IV EST CON
+I-C,issues,Cambio de estado de incidencia,EE,3,id | status | version,FTR,2,I-D | P-D,simple,3,IM IV VER CAM
+I-D,issues,Ficha de incidencia,FI,10,id | ref | project | subject | description | status | type | priority | severity | version,RET,1,incidencia,simple,5,IM IS VER
+H-A,userstories,Alta de historia de usuario,EE,4,project | subject | description | status,FTR,2,H-D | P-D,simple,3,HM HV HT ALT CFG
+H-Q,userstories,Consulta de historia de usuario,CE,8,id | ref | project | subject | description | status | version | status_extra_info.name,FTR,2,H-D | P-D,medio,4,HS HV EST CON
+H-C,userstories,Cambio de estado de historia de usuario,EE,3,id | status | version,FTR,2,H-D | P-D,simple,3,HM HV VER CAM
+H-D,userstories,Ficha de historia de usuario,FI,7,id | ref | project | subject | description | status | version,RET,1,historia de usuario,simple,5,HM HS VER
+P-D,compartido,Configuración del flujo por proyecto,FI,16,project.id | default_task_status | default_issue_status | default_us_status | default_issue_type | default_priority | default_severity | TaskStatus.id | TaskStatus.name | IssueStatus.id | IssueStatus.name | UserStoryStatus.id | UserStoryStatus.name | IssueType.id | Priority.id | Severity.id,RET,7,Project | TaskStatus | IssueStatus | UserStoryStatus | IssueType | Priority | Severity,medio,7,CFG CAT CFG1 CFG2 CFG3

@@ -1,0 +1,8 @@
+﻿archivo,origen,destino,cambio
+taiga/projects/issues/api.py,81,82,ganada
+taiga/projects/issues/services.py,517,516,perdida
+taiga/projects/tasks/api.py,76,77,ganada
+taiga/projects/tasks/api.py,139,140,ganada
+taiga/projects/tasks/api.py,142,145,ganada
+taiga/projects/tasks/services.py,92,93,ganada
+taiga/projects/tasks/services.py,486,485,perdida

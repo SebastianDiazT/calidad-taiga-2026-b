@@ -1,0 +1,110 @@
+﻿fase,id,modulo,base,funcion,entrada,esperado,observado,aprobado
+antes,CA-T-retrieve,tasks,true,get_serializer_class,"[""retrieve"", {}]",TaskNeighborsSerializer,TaskNeighborsSerializer,true
+antes,CA-T-list,tasks,true,get_serializer_class,"[""list"", {}]",TaskListSerializer,TaskListSerializer,true
+antes,CA-T-valido,tasks,true,pre_conditions_on_save,válido,acepta,acepta,true
+antes,CA-T-cerrar,tasks,true,set_finished_date_when_edit_task,"[true, null]",actual,actual,true
+despues,CA-T-retrieve,tasks,true,get_serializer_class,"[""retrieve"", {}]",TaskNeighborsSerializer,TaskNeighborsSerializer,true
+despues,CA-T-list,tasks,true,get_serializer_class,"[""list"", {}]",TaskListSerializer,TaskListSerializer,true
+despues,CA-T-by_ref,tasks,false,get_serializer_class,"[""by_ref"", {}]",TaskNeighborsSerializer,TaskNeighborsSerializer,true
+despues,CA-T-create,tasks,false,get_serializer_class,"[""create"", {}]",TaskSerializer,TaskSerializer,true
+despues,CA-T-valido,tasks,true,pre_conditions_on_save,válido,acepta,acepta,true
+despues,CA-T-sin_sprint,tasks,false,pre_conditions_on_save,sin sprint,acepta,acepta,true
+despues,CA-T-milestone,tasks,false,pre_conditions_on_save,milestone,WrongArguments,WrongArguments,true
+despues,CA-T-user_story,tasks,false,pre_conditions_on_save,user_story,WrongArguments,WrongArguments,true
+despues,CA-T-status,tasks,false,pre_conditions_on_save,status,WrongArguments,WrongArguments,true
+despues,CA-T-sprints,tasks,false,pre_conditions_on_save,sprints distintos,WrongArguments,WrongArguments,true
+despues,CA-T-cerrar,tasks,true,set_finished_date_when_edit_task,"[true, null]",actual,actual,true
+despues,CA-T-reabrir,tasks,false,set_finished_date_when_edit_task,"[false, ""anterior""]",null,null,true
+despues,CA-T-sin_estado,tasks,false,set_finished_date_when_edit_task,"[null, ""anterior""]",anterior,anterior,true
+despues,CA-T-ya_cerrado,tasks,false,set_finished_date_when_edit_task,"[true, ""anterior""]",anterior,anterior,true
+despues,CA-T-abierto,tasks,false,set_finished_date_when_edit_task,"[false, null]",null,null,true
+sin_by_ref,CA-T-retrieve,tasks,true,get_serializer_class,"[""retrieve"", {}]",TaskNeighborsSerializer,TaskNeighborsSerializer,true
+sin_by_ref,CA-T-list,tasks,true,get_serializer_class,"[""list"", {}]",TaskListSerializer,TaskListSerializer,true
+sin_by_ref,CA-T-create,tasks,false,get_serializer_class,"[""create"", {}]",TaskSerializer,TaskSerializer,true
+sin_by_ref,CA-T-valido,tasks,true,pre_conditions_on_save,válido,acepta,acepta,true
+sin_by_ref,CA-T-sin_sprint,tasks,false,pre_conditions_on_save,sin sprint,acepta,acepta,true
+sin_by_ref,CA-T-milestone,tasks,false,pre_conditions_on_save,milestone,WrongArguments,WrongArguments,true
+sin_by_ref,CA-T-user_story,tasks,false,pre_conditions_on_save,user_story,WrongArguments,WrongArguments,true
+sin_by_ref,CA-T-status,tasks,false,pre_conditions_on_save,status,WrongArguments,WrongArguments,true
+sin_by_ref,CA-T-sprints,tasks,false,pre_conditions_on_save,sprints distintos,WrongArguments,WrongArguments,true
+sin_by_ref,CA-T-cerrar,tasks,true,set_finished_date_when_edit_task,"[true, null]",actual,actual,true
+sin_by_ref,CA-T-reabrir,tasks,false,set_finished_date_when_edit_task,"[false, ""anterior""]",null,null,true
+sin_by_ref,CA-T-sin_estado,tasks,false,set_finished_date_when_edit_task,"[null, ""anterior""]",anterior,anterior,true
+sin_by_ref,CA-T-ya_cerrado,tasks,false,set_finished_date_when_edit_task,"[true, ""anterior""]",anterior,anterior,true
+sin_by_ref,CA-T-abierto,tasks,false,set_finished_date_when_edit_task,"[false, null]",null,null,true
+antes,CA-I-retrieve,issues,true,get_serializer_class,"[""retrieve"", {}]",IssueNeighborsSerializer,IssueNeighborsSerializer,true
+antes,CA-I-list,issues,true,get_serializer_class,"[""list"", {}]",IssueListSerializer,IssueListSerializer,true
+antes,CA-I-valido,issues,true,pre_conditions_on_save,válido,acepta,acepta,true
+antes,CA-I-cerrar,issues,true,set_finished_date_when_edit_issue,"[true, null]",actual,actual,true
+despues,CA-I-retrieve,issues,true,get_serializer_class,"[""retrieve"", {}]",IssueNeighborsSerializer,IssueNeighborsSerializer,true
+despues,CA-I-list,issues,true,get_serializer_class,"[""list"", {}]",IssueListSerializer,IssueListSerializer,true
+despues,CA-I-by_ref,issues,false,get_serializer_class,"[""by_ref"", {}]",IssueNeighborsSerializer,IssueNeighborsSerializer,true
+despues,CA-I-create,issues,false,get_serializer_class,"[""create"", {}]",IssueSerializer,IssueSerializer,true
+despues,CA-I-valido,issues,true,pre_conditions_on_save,válido,acepta,acepta,true
+despues,CA-I-sin_sprint,issues,false,pre_conditions_on_save,sin sprint,acepta,acepta,true
+despues,CA-I-milestone,issues,false,pre_conditions_on_save,milestone,PermissionDenied,PermissionDenied,true
+despues,CA-I-status,issues,false,pre_conditions_on_save,status,PermissionDenied,PermissionDenied,true
+despues,CA-I-severity,issues,false,pre_conditions_on_save,severity,PermissionDenied,PermissionDenied,true
+despues,CA-I-priority,issues,false,pre_conditions_on_save,priority,PermissionDenied,PermissionDenied,true
+despues,CA-I-type,issues,false,pre_conditions_on_save,type,PermissionDenied,PermissionDenied,true
+despues,CA-I-cerrar,issues,true,set_finished_date_when_edit_issue,"[true, null]",actual,actual,true
+despues,CA-I-reabrir,issues,false,set_finished_date_when_edit_issue,"[false, ""anterior""]",null,null,true
+despues,CA-I-sin_estado,issues,false,set_finished_date_when_edit_issue,"[null, ""anterior""]",anterior,anterior,true
+despues,CA-I-ya_cerrado,issues,false,set_finished_date_when_edit_issue,"[true, ""anterior""]",anterior,anterior,true
+despues,CA-I-abierto,issues,false,set_finished_date_when_edit_issue,"[false, null]",null,null,true
+sin_by_ref,CA-I-retrieve,issues,true,get_serializer_class,"[""retrieve"", {}]",IssueNeighborsSerializer,IssueNeighborsSerializer,true
+sin_by_ref,CA-I-list,issues,true,get_serializer_class,"[""list"", {}]",IssueListSerializer,IssueListSerializer,true
+sin_by_ref,CA-I-create,issues,false,get_serializer_class,"[""create"", {}]",IssueSerializer,IssueSerializer,true
+sin_by_ref,CA-I-valido,issues,true,pre_conditions_on_save,válido,acepta,acepta,true
+sin_by_ref,CA-I-sin_sprint,issues,false,pre_conditions_on_save,sin sprint,acepta,acepta,true
+sin_by_ref,CA-I-milestone,issues,false,pre_conditions_on_save,milestone,PermissionDenied,PermissionDenied,true
+sin_by_ref,CA-I-status,issues,false,pre_conditions_on_save,status,PermissionDenied,PermissionDenied,true
+sin_by_ref,CA-I-severity,issues,false,pre_conditions_on_save,severity,PermissionDenied,PermissionDenied,true
+sin_by_ref,CA-I-priority,issues,false,pre_conditions_on_save,priority,PermissionDenied,PermissionDenied,true
+sin_by_ref,CA-I-type,issues,false,pre_conditions_on_save,type,PermissionDenied,PermissionDenied,true
+sin_by_ref,CA-I-cerrar,issues,true,set_finished_date_when_edit_issue,"[true, null]",actual,actual,true
+sin_by_ref,CA-I-reabrir,issues,false,set_finished_date_when_edit_issue,"[false, ""anterior""]",null,null,true
+sin_by_ref,CA-I-sin_estado,issues,false,set_finished_date_when_edit_issue,"[null, ""anterior""]",anterior,anterior,true
+sin_by_ref,CA-I-ya_cerrado,issues,false,set_finished_date_when_edit_issue,"[true, ""anterior""]",anterior,anterior,true
+sin_by_ref,CA-I-abierto,issues,false,set_finished_date_when_edit_issue,"[false, null]",null,null,true
+antes,CA-U-retrieve,userstories,true,get_serializer_class,"[""retrieve"", {}]",UserStoryNeighborsSerializer,UserStoryNeighborsSerializer,true
+antes,CA-U-list,userstories,true,get_serializer_class,"[""list"", {}]",UserStoryListSerializer,UserStoryListSerializer,true
+antes,CA-U-valido,userstories,true,pre_conditions_on_save,válido,acepta,acepta,true
+antes,CA-U-cerrar,userstories,true,calculate_userstory_is_closed,"[true, []]",true,true,true
+despues,CA-U-retrieve,userstories,true,get_serializer_class,"[""retrieve"", {}]",UserStoryNeighborsSerializer,UserStoryNeighborsSerializer,true
+despues,CA-U-list,userstories,true,get_serializer_class,"[""list"", {}]",UserStoryListSerializer,UserStoryListSerializer,true
+despues,CA-U-by_ref,userstories,false,get_serializer_class,"[""by_ref"", {}]",UserStoryNeighborsSerializer,UserStoryNeighborsSerializer,true
+despues,CA-U-create,userstories,false,get_serializer_class,"[""create"", {}]",UserStorySerializer,UserStorySerializer,true
+despues,CA-U-referencias,userstories,false,get_serializer_class,"[""list"", {""only_ref"": ""1""}]",UserStoryOnlyRefSerializer,UserStoryOnlyRefSerializer,true
+despues,CA-U-panel,userstories,false,get_serializer_class,"[""list"", {""dashboard"": ""1""}]",UserStoryLightSerializer,UserStoryLightSerializer,true
+despues,CA-U-prioridad,userstories,false,get_serializer_class,"[""list"", {""only_ref"": ""1"", ""dashboard"": ""1""}]",UserStoryOnlyRefSerializer,UserStoryOnlyRefSerializer,true
+despues,CA-U-valido,userstories,true,pre_conditions_on_save,válido,acepta,acepta,true
+despues,CA-U-sin_sprint,userstories,false,pre_conditions_on_save,sin sprint,acepta,acepta,true
+despues,CA-U-milestone,userstories,false,pre_conditions_on_save,milestone,PermissionDenied,PermissionDenied,true
+despues,CA-U-status,userstories,false,pre_conditions_on_save,status,PermissionDenied,PermissionDenied,true
+despues,CA-U-swimlane,userstories,false,pre_conditions_on_save,swimlane,PermissionDenied,PermissionDenied,true
+despues,CA-U-cerrar,userstories,true,calculate_userstory_is_closed,"[true, []]",true,true,true
+despues,CA-U-abierto,userstories,false,calculate_userstory_is_closed,"[false, []]",false,false,true
+despues,CA-U-sin_estado,userstories,false,calculate_userstory_is_closed,"[null, [true]]",false,false,true
+despues,CA-U-todas,userstories,false,calculate_userstory_is_closed,"[false, [true, true]]",true,true,true
+despues,CA-U-mixto,userstories,false,calculate_userstory_is_closed,"[true, [true, false]]",false,false,true
+despues,CA-U-tarea_sin_estado,userstories,false,calculate_userstory_is_closed,"[true, [true, null]]",false,false,true
+despues,CA-U-ninguna,userstories,false,calculate_userstory_is_closed,"[true, [false, false]]",false,false,true
+sin_by_ref,CA-U-retrieve,userstories,true,get_serializer_class,"[""retrieve"", {}]",UserStoryNeighborsSerializer,UserStoryNeighborsSerializer,true
+sin_by_ref,CA-U-list,userstories,true,get_serializer_class,"[""list"", {}]",UserStoryListSerializer,UserStoryListSerializer,true
+sin_by_ref,CA-U-create,userstories,false,get_serializer_class,"[""create"", {}]",UserStorySerializer,UserStorySerializer,true
+sin_by_ref,CA-U-referencias,userstories,false,get_serializer_class,"[""list"", {""only_ref"": ""1""}]",UserStoryOnlyRefSerializer,UserStoryOnlyRefSerializer,true
+sin_by_ref,CA-U-panel,userstories,false,get_serializer_class,"[""list"", {""dashboard"": ""1""}]",UserStoryLightSerializer,UserStoryLightSerializer,true
+sin_by_ref,CA-U-prioridad,userstories,false,get_serializer_class,"[""list"", {""only_ref"": ""1"", ""dashboard"": ""1""}]",UserStoryOnlyRefSerializer,UserStoryOnlyRefSerializer,true
+sin_by_ref,CA-U-valido,userstories,true,pre_conditions_on_save,válido,acepta,acepta,true
+sin_by_ref,CA-U-sin_sprint,userstories,false,pre_conditions_on_save,sin sprint,acepta,acepta,true
+sin_by_ref,CA-U-milestone,userstories,false,pre_conditions_on_save,milestone,PermissionDenied,PermissionDenied,true
+sin_by_ref,CA-U-status,userstories,false,pre_conditions_on_save,status,PermissionDenied,PermissionDenied,true
+sin_by_ref,CA-U-swimlane,userstories,false,pre_conditions_on_save,swimlane,PermissionDenied,PermissionDenied,true
+sin_by_ref,CA-U-cerrar,userstories,true,calculate_userstory_is_closed,"[true, []]",true,true,true
+sin_by_ref,CA-U-abierto,userstories,false,calculate_userstory_is_closed,"[false, []]",false,false,true
+sin_by_ref,CA-U-sin_estado,userstories,false,calculate_userstory_is_closed,"[null, [true]]",false,false,true
+sin_by_ref,CA-U-todas,userstories,false,calculate_userstory_is_closed,"[false, [true, true]]",true,true,true
+sin_by_ref,CA-U-mixto,userstories,false,calculate_userstory_is_closed,"[true, [true, false]]",false,false,true
+sin_by_ref,CA-U-tarea_sin_estado,userstories,false,calculate_userstory_is_closed,"[true, [true, null]]",false,false,true
+sin_by_ref,CA-U-ninguna,userstories,false,calculate_userstory_is_closed,"[true, [false, false]]",false,false,true

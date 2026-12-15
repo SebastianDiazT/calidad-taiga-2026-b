@@ -1,0 +1,147 @@
+{
+  "commit": "ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3",
+  "python": "3.12.14",
+  "coverage": "7.10.7",
+  "sha256_lf": {
+    "tasks/api.py": "4c96219d0d418b45b87b6f00b48b114890a830797027102ba3687d7d235b142d",
+    "tasks/signals.py": "d2fa3a3604cebdd351e57b759e93f9a4d77ac0460ddca059b684863b45644778",
+    "issues/api.py": "4b3af2e9acec4af679550d370f85def2c4d3a663727ab9edcc653f7a24eda072",
+    "issues/signals.py": "e91f88c3a8a490b5b6e95ec507c810142575d4a97c31bf27c7dafc53c2f8c8c5",
+    "userstories/api.py": "76d894c52febb1f724fa93dab14b9079461ae5f1f0963ac0adc62d481947e075",
+    "userstories/services.py": "d98c311f81e935a5a03bf02ad8f4981ee868f91c8df7cef3b2a71cf8a3564daa"
+  },
+  "modulos": {
+    "tasks": {
+      "antes": {
+        "casos": 4,
+        "aprobados": 4,
+        "ramas": 18,
+        "cubiertas": 9,
+        "cobertura_pct": 50.0,
+        "mutantes": 10,
+        "detectados": 2,
+        "mutacion_pct": 20.0
+      },
+      "despues": {
+        "casos": 15,
+        "aprobados": 15,
+        "ramas": 18,
+        "cubiertas": 18,
+        "cobertura_pct": 100.0,
+        "mutantes": 10,
+        "detectados": 10,
+        "mutacion_pct": 100.0
+      },
+      "sin_by_ref": {
+        "casos": 14,
+        "aprobados": 14,
+        "ramas": 18,
+        "cubiertas": 18,
+        "cobertura_pct": 100.0,
+        "mutantes": 10,
+        "detectados": 9,
+        "mutacion_pct": 90.0
+      },
+      "ganancia_pp": 50.0
+    },
+    "issues": {
+      "antes": {
+        "casos": 4,
+        "aprobados": 4,
+        "ramas": 20,
+        "cubiertas": 10,
+        "cobertura_pct": 50.0,
+        "mutantes": 11,
+        "detectados": 2,
+        "mutacion_pct": 18.18
+      },
+      "despues": {
+        "casos": 16,
+        "aprobados": 16,
+        "ramas": 20,
+        "cubiertas": 20,
+        "cobertura_pct": 100.0,
+        "mutantes": 11,
+        "detectados": 11,
+        "mutacion_pct": 100.0
+      },
+      "sin_by_ref": {
+        "casos": 15,
+        "aprobados": 15,
+        "ramas": 20,
+        "cubiertas": 20,
+        "cobertura_pct": 100.0,
+        "mutantes": 11,
+        "detectados": 10,
+        "mutacion_pct": 90.91
+      },
+      "ganancia_pp": 50.0
+    },
+    "userstories": {
+      "antes": {
+        "casos": 4,
+        "aprobados": 4,
+        "ramas": 20,
+        "cubiertas": 10,
+        "cobertura_pct": 50.0,
+        "mutantes": 11,
+        "detectados": 2,
+        "mutacion_pct": 18.18
+      },
+      "despues": {
+        "casos": 19,
+        "aprobados": 19,
+        "ramas": 20,
+        "cubiertas": 20,
+        "cobertura_pct": 100.0,
+        "mutantes": 11,
+        "detectados": 11,
+        "mutacion_pct": 100.0
+      },
+      "sin_by_ref": {
+        "casos": 18,
+        "aprobados": 18,
+        "ramas": 20,
+        "cubiertas": 20,
+        "cobertura_pct": 100.0,
+        "mutantes": 11,
+        "detectados": 10,
+        "mutacion_pct": 90.91
+      },
+      "ganancia_pp": 50.0
+    }
+  },
+  "total": {
+    "antes": {
+      "casos": 12,
+      "aprobados": 12,
+      "ramas": 58,
+      "cubiertas": 29,
+      "cobertura_pct": 50.0,
+      "mutantes": 32,
+      "detectados": 6,
+      "mutacion_pct": 18.75
+    },
+    "despues": {
+      "casos": 50,
+      "aprobados": 50,
+      "ramas": 58,
+      "cubiertas": 58,
+      "cobertura_pct": 100.0,
+      "mutantes": 32,
+      "detectados": 32,
+      "mutacion_pct": 100.0
+    },
+    "sin_by_ref": {
+      "casos": 47,
+      "aprobados": 47,
+      "ramas": 58,
+      "cubiertas": 58,
+      "cobertura_pct": 100.0,
+      "mutantes": 32,
+      "detectados": 29,
+      "mutacion_pct": 90.62
+    },
+    "ganancia_pp": 50.0
+  }
+}

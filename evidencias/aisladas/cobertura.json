@@ -1,0 +1,1646 @@
+{
+  "antes": [
+    {
+      "modulo": "tasks",
+      "archivo": "taiga/projects/tasks/api.py",
+      "funcion": "TaskViewSet.get_serializer_class",
+      "inicio": 75,
+      "fin": 82,
+      "complejidad": 3,
+      "executed_lines": [
+        76,
+        77,
+        79,
+        80
+      ],
+      "summary": {
+        "covered_lines": 4,
+        "num_statements": 5,
+        "percent_covered": 77.77777777777777,
+        "percent_covered_display": "78",
+        "missing_lines": 1,
+        "excluded_lines": 0,
+        "num_branches": 4,
+        "num_partial_branches": 1,
+        "covered_branches": 3,
+        "missing_branches": 1
+      },
+      "missing_lines": [
+        82
+      ],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          76,
+          77
+        ],
+        [
+          76,
+          79
+        ],
+        [
+          79,
+          80
+        ]
+      ],
+      "missing_branches": [
+        [
+          79,
+          82
+        ]
+      ]
+    },
+    {
+      "modulo": "tasks",
+      "archivo": "taiga/projects/tasks/api.py",
+      "funcion": "TaskViewSet.pre_conditions_on_save",
+      "inicio": 98,
+      "fin": 111,
+      "complejidad": 10,
+      "executed_lines": [
+        99,
+        101,
+        104,
+        107,
+        110
+      ],
+      "summary": {
+        "covered_lines": 5,
+        "num_statements": 9,
+        "percent_covered": 52.94117647058823,
+        "percent_covered_display": "53",
+        "missing_lines": 4,
+        "excluded_lines": 0,
+        "num_branches": 8,
+        "num_partial_branches": 4,
+        "covered_branches": 4,
+        "missing_branches": 4
+      },
+      "missing_lines": [
+        102,
+        105,
+        108,
+        111
+      ],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          101,
+          104
+        ],
+        [
+          104,
+          107
+        ],
+        [
+          107,
+          110
+        ],
+        [
+          110,
+          -98
+        ]
+      ],
+      "missing_branches": [
+        [
+          101,
+          102
+        ],
+        [
+          104,
+          105
+        ],
+        [
+          107,
+          108
+        ],
+        [
+          110,
+          111
+        ]
+      ]
+    },
+    {
+      "modulo": "tasks",
+      "archivo": "taiga/projects/tasks/signals.py",
+      "funcion": "set_finished_date_when_edit_task",
+      "inicio": 94,
+      "fin": 100,
+      "complejidad": 6,
+      "executed_lines": [
+        95,
+        97,
+        98
+      ],
+      "summary": {
+        "covered_lines": 3,
+        "num_statements": 6,
+        "percent_covered": 41.666666666666664,
+        "percent_covered_display": "42",
+        "missing_lines": 3,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 2,
+        "covered_branches": 2,
+        "missing_branches": 4
+      },
+      "missing_lines": [
+        96,
+        99,
+        100
+      ],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          95,
+          97
+        ],
+        [
+          97,
+          98
+        ]
+      ],
+      "missing_branches": [
+        [
+          95,
+          96
+        ],
+        [
+          97,
+          99
+        ],
+        [
+          99,
+          -94
+        ],
+        [
+          99,
+          100
+        ]
+      ]
+    },
+    {
+      "modulo": "issues",
+      "archivo": "taiga/projects/issues/api.py",
+      "funcion": "IssueViewSet.get_serializer_class",
+      "inicio": 80,
+      "fin": 87,
+      "complejidad": 3,
+      "executed_lines": [
+        81,
+        82,
+        84,
+        85
+      ],
+      "summary": {
+        "covered_lines": 4,
+        "num_statements": 5,
+        "percent_covered": 77.77777777777777,
+        "percent_covered_display": "78",
+        "missing_lines": 1,
+        "excluded_lines": 0,
+        "num_branches": 4,
+        "num_partial_branches": 1,
+        "covered_branches": 3,
+        "missing_branches": 1
+      },
+      "missing_lines": [
+        87
+      ],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          81,
+          82
+        ],
+        [
+          81,
+          84
+        ],
+        [
+          84,
+          85
+        ]
+      ],
+      "missing_branches": [
+        [
+          84,
+          87
+        ]
+      ]
+    },
+    {
+      "modulo": "issues",
+      "archivo": "taiga/projects/issues/api.py",
+      "funcion": "IssueViewSet.pre_conditions_on_save",
+      "inicio": 159,
+      "fin": 180,
+      "complejidad": 11,
+      "executed_lines": [
+        160,
+        164,
+        168,
+        172,
+        176,
+        180
+      ],
+      "summary": {
+        "covered_lines": 6,
+        "num_statements": 11,
+        "percent_covered": 52.38095238095238,
+        "percent_covered_display": "52",
+        "missing_lines": 5,
+        "excluded_lines": 0,
+        "num_branches": 10,
+        "num_partial_branches": 5,
+        "covered_branches": 5,
+        "missing_branches": 5
+      },
+      "missing_lines": [
+        161,
+        165,
+        169,
+        173,
+        177
+      ],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          160,
+          164
+        ],
+        [
+          164,
+          168
+        ],
+        [
+          168,
+          172
+        ],
+        [
+          172,
+          176
+        ],
+        [
+          176,
+          180
+        ]
+      ],
+      "missing_branches": [
+        [
+          160,
+          161
+        ],
+        [
+          164,
+          165
+        ],
+        [
+          168,
+          169
+        ],
+        [
+          172,
+          173
+        ],
+        [
+          176,
+          177
+        ]
+      ]
+    },
+    {
+      "modulo": "issues",
+      "archivo": "taiga/projects/issues/signals.py",
+      "funcion": "set_finished_date_when_edit_issue",
+      "inicio": 28,
+      "fin": 34,
+      "complejidad": 6,
+      "executed_lines": [
+        29,
+        31,
+        32
+      ],
+      "summary": {
+        "covered_lines": 3,
+        "num_statements": 6,
+        "percent_covered": 41.666666666666664,
+        "percent_covered_display": "42",
+        "missing_lines": 3,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 2,
+        "covered_branches": 2,
+        "missing_branches": 4
+      },
+      "missing_lines": [
+        30,
+        33,
+        34
+      ],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          29,
+          31
+        ],
+        [
+          31,
+          32
+        ]
+      ],
+      "missing_branches": [
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          33,
+          -28
+        ],
+        [
+          33,
+          34
+        ]
+      ]
+    },
+    {
+      "modulo": "userstories",
+      "archivo": "taiga/projects/userstories/api.py",
+      "funcion": "UserStoryViewSet.get_serializer_class",
+      "inicio": 94,
+      "fin": 105,
+      "complejidad": 5,
+      "executed_lines": [
+        95,
+        96,
+        98,
+        99,
+        101,
+        103
+      ],
+      "summary": {
+        "covered_lines": 6,
+        "num_statements": 9,
+        "percent_covered": 64.70588235294117,
+        "percent_covered_display": "65",
+        "missing_lines": 3,
+        "excluded_lines": 0,
+        "num_branches": 8,
+        "num_partial_branches": 3,
+        "covered_branches": 5,
+        "missing_branches": 3
+      },
+      "missing_lines": [
+        100,
+        102,
+        105
+      ],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          95,
+          96
+        ],
+        [
+          95,
+          98
+        ],
+        [
+          98,
+          99
+        ],
+        [
+          99,
+          101
+        ],
+        [
+          101,
+          103
+        ]
+      ],
+      "missing_branches": [
+        [
+          98,
+          105
+        ],
+        [
+          99,
+          100
+        ],
+        [
+          101,
+          102
+        ]
+      ]
+    },
+    {
+      "modulo": "userstories",
+      "archivo": "taiga/projects/userstories/api.py",
+      "funcion": "UserStoryViewSet.pre_conditions_on_save",
+      "inicio": 186,
+      "fin": 199,
+      "complejidad": 7,
+      "executed_lines": [
+        187,
+        189,
+        193,
+        197
+      ],
+      "summary": {
+        "covered_lines": 4,
+        "num_statements": 7,
+        "percent_covered": 53.84615384615385,
+        "percent_covered_display": "54",
+        "missing_lines": 3,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 3,
+        "covered_branches": 3,
+        "missing_branches": 3
+      },
+      "missing_lines": [
+        190,
+        194,
+        198
+      ],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          189,
+          193
+        ],
+        [
+          193,
+          197
+        ],
+        [
+          197,
+          -186
+        ]
+      ],
+      "missing_branches": [
+        [
+          189,
+          190
+        ],
+        [
+          193,
+          194
+        ],
+        [
+          197,
+          198
+        ]
+      ]
+    },
+    {
+      "modulo": "userstories",
+      "archivo": "taiga/projects/userstories/services.py",
+      "funcion": "calculate_userstory_is_closed",
+      "inicio": 455,
+      "fin": 470,
+      "complejidad": 7,
+      "executed_lines": [
+        456,
+        459,
+        460
+      ],
+      "summary": {
+        "covered_lines": 3,
+        "num_statements": 7,
+        "percent_covered": 38.46153846153846,
+        "percent_covered_display": "38",
+        "missing_lines": 4,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 2,
+        "covered_branches": 2,
+        "missing_branches": 4
+      },
+      "missing_lines": [
+        457,
+        462,
+        468,
+        470
+      ],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          456,
+          459
+        ],
+        [
+          459,
+          460
+        ]
+      ],
+      "missing_branches": [
+        [
+          456,
+          457
+        ],
+        [
+          459,
+          462
+        ],
+        [
+          462,
+          468
+        ],
+        [
+          462,
+          470
+        ]
+      ]
+    }
+  ],
+  "despues": [
+    {
+      "modulo": "tasks",
+      "archivo": "taiga/projects/tasks/api.py",
+      "funcion": "TaskViewSet.get_serializer_class",
+      "inicio": 75,
+      "fin": 82,
+      "complejidad": 3,
+      "executed_lines": [
+        76,
+        77,
+        79,
+        80,
+        82
+      ],
+      "summary": {
+        "covered_lines": 5,
+        "num_statements": 5,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 4,
+        "num_partial_branches": 0,
+        "covered_branches": 4,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          76,
+          77
+        ],
+        [
+          76,
+          79
+        ],
+        [
+          79,
+          80
+        ],
+        [
+          79,
+          82
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "tasks",
+      "archivo": "taiga/projects/tasks/api.py",
+      "funcion": "TaskViewSet.pre_conditions_on_save",
+      "inicio": 98,
+      "fin": 111,
+      "complejidad": 10,
+      "executed_lines": [
+        99,
+        101,
+        102,
+        104,
+        105,
+        107,
+        108,
+        110,
+        111
+      ],
+      "summary": {
+        "covered_lines": 9,
+        "num_statements": 9,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 8,
+        "num_partial_branches": 0,
+        "covered_branches": 8,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          101,
+          102
+        ],
+        [
+          101,
+          104
+        ],
+        [
+          104,
+          105
+        ],
+        [
+          104,
+          107
+        ],
+        [
+          107,
+          108
+        ],
+        [
+          107,
+          110
+        ],
+        [
+          110,
+          -98
+        ],
+        [
+          110,
+          111
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "tasks",
+      "archivo": "taiga/projects/tasks/signals.py",
+      "funcion": "set_finished_date_when_edit_task",
+      "inicio": 94,
+      "fin": 100,
+      "complejidad": 6,
+      "executed_lines": [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "summary": {
+        "covered_lines": 6,
+        "num_statements": 6,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 0,
+        "covered_branches": 6,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          95,
+          96
+        ],
+        [
+          95,
+          97
+        ],
+        [
+          97,
+          98
+        ],
+        [
+          97,
+          99
+        ],
+        [
+          99,
+          -94
+        ],
+        [
+          99,
+          100
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "issues",
+      "archivo": "taiga/projects/issues/api.py",
+      "funcion": "IssueViewSet.get_serializer_class",
+      "inicio": 80,
+      "fin": 87,
+      "complejidad": 3,
+      "executed_lines": [
+        81,
+        82,
+        84,
+        85,
+        87
+      ],
+      "summary": {
+        "covered_lines": 5,
+        "num_statements": 5,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 4,
+        "num_partial_branches": 0,
+        "covered_branches": 4,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          81,
+          82
+        ],
+        [
+          81,
+          84
+        ],
+        [
+          84,
+          85
+        ],
+        [
+          84,
+          87
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "issues",
+      "archivo": "taiga/projects/issues/api.py",
+      "funcion": "IssueViewSet.pre_conditions_on_save",
+      "inicio": 159,
+      "fin": 180,
+      "complejidad": 11,
+      "executed_lines": [
+        160,
+        161,
+        164,
+        165,
+        168,
+        169,
+        172,
+        173,
+        176,
+        177,
+        180
+      ],
+      "summary": {
+        "covered_lines": 11,
+        "num_statements": 11,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 10,
+        "num_partial_branches": 0,
+        "covered_branches": 10,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          160,
+          161
+        ],
+        [
+          160,
+          164
+        ],
+        [
+          164,
+          165
+        ],
+        [
+          164,
+          168
+        ],
+        [
+          168,
+          169
+        ],
+        [
+          168,
+          172
+        ],
+        [
+          172,
+          173
+        ],
+        [
+          172,
+          176
+        ],
+        [
+          176,
+          177
+        ],
+        [
+          176,
+          180
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "issues",
+      "archivo": "taiga/projects/issues/signals.py",
+      "funcion": "set_finished_date_when_edit_issue",
+      "inicio": 28,
+      "fin": 34,
+      "complejidad": 6,
+      "executed_lines": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "summary": {
+        "covered_lines": 6,
+        "num_statements": 6,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 0,
+        "covered_branches": 6,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          29,
+          30
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          33,
+          -28
+        ],
+        [
+          33,
+          34
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "userstories",
+      "archivo": "taiga/projects/userstories/api.py",
+      "funcion": "UserStoryViewSet.get_serializer_class",
+      "inicio": 94,
+      "fin": 105,
+      "complejidad": 5,
+      "executed_lines": [
+        95,
+        96,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        105
+      ],
+      "summary": {
+        "covered_lines": 9,
+        "num_statements": 9,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 8,
+        "num_partial_branches": 0,
+        "covered_branches": 8,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          95,
+          96
+        ],
+        [
+          95,
+          98
+        ],
+        [
+          98,
+          99
+        ],
+        [
+          98,
+          105
+        ],
+        [
+          99,
+          100
+        ],
+        [
+          99,
+          101
+        ],
+        [
+          101,
+          102
+        ],
+        [
+          101,
+          103
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "userstories",
+      "archivo": "taiga/projects/userstories/api.py",
+      "funcion": "UserStoryViewSet.pre_conditions_on_save",
+      "inicio": 186,
+      "fin": 199,
+      "complejidad": 7,
+      "executed_lines": [
+        187,
+        189,
+        190,
+        193,
+        194,
+        197,
+        198
+      ],
+      "summary": {
+        "covered_lines": 7,
+        "num_statements": 7,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 0,
+        "covered_branches": 6,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          189,
+          190
+        ],
+        [
+          189,
+          193
+        ],
+        [
+          193,
+          194
+        ],
+        [
+          193,
+          197
+        ],
+        [
+          197,
+          -186
+        ],
+        [
+          197,
+          198
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "userstories",
+      "archivo": "taiga/projects/userstories/services.py",
+      "funcion": "calculate_userstory_is_closed",
+      "inicio": 455,
+      "fin": 470,
+      "complejidad": 7,
+      "executed_lines": [
+        456,
+        457,
+        459,
+        460,
+        462,
+        468,
+        470
+      ],
+      "summary": {
+        "covered_lines": 7,
+        "num_statements": 7,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 0,
+        "covered_branches": 6,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          456,
+          457
+        ],
+        [
+          456,
+          459
+        ],
+        [
+          459,
+          460
+        ],
+        [
+          459,
+          462
+        ],
+        [
+          462,
+          468
+        ],
+        [
+          462,
+          470
+        ]
+      ],
+      "missing_branches": []
+    }
+  ],
+  "sin_by_ref": [
+    {
+      "modulo": "tasks",
+      "archivo": "taiga/projects/tasks/api.py",
+      "funcion": "TaskViewSet.get_serializer_class",
+      "inicio": 75,
+      "fin": 82,
+      "complejidad": 3,
+      "executed_lines": [
+        76,
+        77,
+        79,
+        80,
+        82
+      ],
+      "summary": {
+        "covered_lines": 5,
+        "num_statements": 5,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 4,
+        "num_partial_branches": 0,
+        "covered_branches": 4,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          76,
+          77
+        ],
+        [
+          76,
+          79
+        ],
+        [
+          79,
+          80
+        ],
+        [
+          79,
+          82
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "tasks",
+      "archivo": "taiga/projects/tasks/api.py",
+      "funcion": "TaskViewSet.pre_conditions_on_save",
+      "inicio": 98,
+      "fin": 111,
+      "complejidad": 10,
+      "executed_lines": [
+        99,
+        101,
+        102,
+        104,
+        105,
+        107,
+        108,
+        110,
+        111
+      ],
+      "summary": {
+        "covered_lines": 9,
+        "num_statements": 9,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 8,
+        "num_partial_branches": 0,
+        "covered_branches": 8,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          101,
+          102
+        ],
+        [
+          101,
+          104
+        ],
+        [
+          104,
+          105
+        ],
+        [
+          104,
+          107
+        ],
+        [
+          107,
+          108
+        ],
+        [
+          107,
+          110
+        ],
+        [
+          110,
+          -98
+        ],
+        [
+          110,
+          111
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "tasks",
+      "archivo": "taiga/projects/tasks/signals.py",
+      "funcion": "set_finished_date_when_edit_task",
+      "inicio": 94,
+      "fin": 100,
+      "complejidad": 6,
+      "executed_lines": [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "summary": {
+        "covered_lines": 6,
+        "num_statements": 6,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 0,
+        "covered_branches": 6,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          95,
+          96
+        ],
+        [
+          95,
+          97
+        ],
+        [
+          97,
+          98
+        ],
+        [
+          97,
+          99
+        ],
+        [
+          99,
+          -94
+        ],
+        [
+          99,
+          100
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "issues",
+      "archivo": "taiga/projects/issues/api.py",
+      "funcion": "IssueViewSet.get_serializer_class",
+      "inicio": 80,
+      "fin": 87,
+      "complejidad": 3,
+      "executed_lines": [
+        81,
+        82,
+        84,
+        85,
+        87
+      ],
+      "summary": {
+        "covered_lines": 5,
+        "num_statements": 5,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 4,
+        "num_partial_branches": 0,
+        "covered_branches": 4,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          81,
+          82
+        ],
+        [
+          81,
+          84
+        ],
+        [
+          84,
+          85
+        ],
+        [
+          84,
+          87
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "issues",
+      "archivo": "taiga/projects/issues/api.py",
+      "funcion": "IssueViewSet.pre_conditions_on_save",
+      "inicio": 159,
+      "fin": 180,
+      "complejidad": 11,
+      "executed_lines": [
+        160,
+        161,
+        164,
+        165,
+        168,
+        169,
+        172,
+        173,
+        176,
+        177,
+        180
+      ],
+      "summary": {
+        "covered_lines": 11,
+        "num_statements": 11,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 10,
+        "num_partial_branches": 0,
+        "covered_branches": 10,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          160,
+          161
+        ],
+        [
+          160,
+          164
+        ],
+        [
+          164,
+          165
+        ],
+        [
+          164,
+          168
+        ],
+        [
+          168,
+          169
+        ],
+        [
+          168,
+          172
+        ],
+        [
+          172,
+          173
+        ],
+        [
+          172,
+          176
+        ],
+        [
+          176,
+          177
+        ],
+        [
+          176,
+          180
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "issues",
+      "archivo": "taiga/projects/issues/signals.py",
+      "funcion": "set_finished_date_when_edit_issue",
+      "inicio": 28,
+      "fin": 34,
+      "complejidad": 6,
+      "executed_lines": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "summary": {
+        "covered_lines": 6,
+        "num_statements": 6,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 0,
+        "covered_branches": 6,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          29,
+          30
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          33,
+          -28
+        ],
+        [
+          33,
+          34
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "userstories",
+      "archivo": "taiga/projects/userstories/api.py",
+      "funcion": "UserStoryViewSet.get_serializer_class",
+      "inicio": 94,
+      "fin": 105,
+      "complejidad": 5,
+      "executed_lines": [
+        95,
+        96,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        105
+      ],
+      "summary": {
+        "covered_lines": 9,
+        "num_statements": 9,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 8,
+        "num_partial_branches": 0,
+        "covered_branches": 8,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          95,
+          96
+        ],
+        [
+          95,
+          98
+        ],
+        [
+          98,
+          99
+        ],
+        [
+          98,
+          105
+        ],
+        [
+          99,
+          100
+        ],
+        [
+          99,
+          101
+        ],
+        [
+          101,
+          102
+        ],
+        [
+          101,
+          103
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "userstories",
+      "archivo": "taiga/projects/userstories/api.py",
+      "funcion": "UserStoryViewSet.pre_conditions_on_save",
+      "inicio": 186,
+      "fin": 199,
+      "complejidad": 7,
+      "executed_lines": [
+        187,
+        189,
+        190,
+        193,
+        194,
+        197,
+        198
+      ],
+      "summary": {
+        "covered_lines": 7,
+        "num_statements": 7,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 0,
+        "covered_branches": 6,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          189,
+          190
+        ],
+        [
+          189,
+          193
+        ],
+        [
+          193,
+          194
+        ],
+        [
+          193,
+          197
+        ],
+        [
+          197,
+          -186
+        ],
+        [
+          197,
+          198
+        ]
+      ],
+      "missing_branches": []
+    },
+    {
+      "modulo": "userstories",
+      "archivo": "taiga/projects/userstories/services.py",
+      "funcion": "calculate_userstory_is_closed",
+      "inicio": 455,
+      "fin": 470,
+      "complejidad": 7,
+      "executed_lines": [
+        456,
+        457,
+        459,
+        460,
+        462,
+        468,
+        470
+      ],
+      "summary": {
+        "covered_lines": 7,
+        "num_statements": 7,
+        "percent_covered": 100.0,
+        "percent_covered_display": "100",
+        "missing_lines": 0,
+        "excluded_lines": 0,
+        "num_branches": 6,
+        "num_partial_branches": 0,
+        "covered_branches": 6,
+        "missing_branches": 0
+      },
+      "missing_lines": [],
+      "excluded_lines": [],
+      "executed_branches": [
+        [
+          456,
+          457
+        ],
+        [
+          456,
+          459
+        ],
+        [
+          459,
+          460
+        ],
+        [
+          459,
+          462
+        ],
+        [
+          462,
+          468
+        ],
+        [
+          462,
+          470
+        ]
+      ],
+      "missing_branches": []
+    }
+  ]
+}

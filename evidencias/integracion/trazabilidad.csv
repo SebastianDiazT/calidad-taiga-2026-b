@@ -1,0 +1,19 @@
+﻿id,modulo,requisito,caso,commit,resultado,decision,evidencia
+T-01,tasks,Crear con asunto y estado inicial del proyecto,test_contrato[alta-tasks],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+T-02,tasks,"Recuperar el mismo identificador, asunto y estado",test_contrato[lectura-tasks],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+T-03,tasks,Persistir el nuevo estado e incrementar la versión,test_contrato[cambio-tasks],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+T-04,tasks,Exportar un único registro y preservar su asunto con coma y tilde,test_contrato[csv-tasks],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+T-05,tasks,Contar uno en el estado inicial y cero en el final,test_contrato[filtros-tasks],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+T-06,tasks,Rechazar una edición sin versión y conservar el estado,test_contrato[version-tasks],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+I-01,issues,Crear con asunto y estado inicial del proyecto,test_contrato[alta-issues],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+I-02,issues,"Recuperar el mismo identificador, asunto y estado",test_contrato[lectura-issues],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+I-03,issues,Persistir el nuevo estado e incrementar la versión,test_contrato[cambio-issues],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+I-04,issues,Exportar un único registro y preservar su asunto con coma y tilde,test_contrato[csv-issues],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+I-05,issues,Contar uno en el estado inicial y cero en el final,test_contrato[filtros-issues],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+I-06,issues,Rechazar una edición sin versión y conservar el estado,test_contrato[version-issues],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+U-01,userstories,Crear con asunto y estado inicial del proyecto,test_contrato[alta-userstories],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+U-02,userstories,"Recuperar el mismo identificador, asunto y estado",test_contrato[lectura-userstories],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+U-03,userstories,Persistir el nuevo estado e incrementar la versión,test_contrato[cambio-userstories],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+U-04,userstories,Exportar un único registro y preservar su asunto con coma y tilde,test_contrato[csv-userstories],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+U-05,userstories,Contar uno en el estado inicial y cero en el final,test_contrato[filtros-userstories],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml
+U-06,userstories,Rechazar una edición sin versión y conservar el estado,test_contrato[version-userstories],ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3,ok,aceptado,pytest_despues.xml

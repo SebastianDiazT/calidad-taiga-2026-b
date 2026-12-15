@@ -1,0 +1,14 @@
+{
+  "fuente": "https://api.github.com/repos/taigaio/taiga-back",
+  "consulta_lima": "2026-12-13",
+  "full_name": "taigaio/taiga-back",
+  "html_url": "https://github.com/taigaio/taiga-back",
+  "stargazers_count": 858,
+  "language": "Python",
+  "default_branch": "main",
+  "created_at": "2021-04-14T12:18:59Z",
+  "pushed_at": "2026-12-11T11:53:51Z",
+  "corte_elegido": "ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3",
+  "zip": "https://codeload.github.com/taigaio/taiga-back/zip/ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3",
+  "sha256_zip": "1e41e69ee5f71bc1486717c7eb31eeb9f2ddc9773e2be930e826d58ca77a7eca"
+}

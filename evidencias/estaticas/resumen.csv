@@ -1,0 +1,6 @@
+alcance,archivos,ncloc,cloc,loc,vacias,clases,comentarios_pct,funciones,cc_mediana,cc_max,cc_mayor_10,cc_mayor_10_pct,cc_top,cc_archivo,cc_linea,volumen,dificultad_mediana,esfuerzo,dependencias_externas,dependientes_externos
+backend,527,40768,5958,46726,11320,1223,12.7509,2580,2.0,66,84,3.2558,JiraImporterCommon._transform_history_data,taiga/importers/jira/common.py,482,57465.33256,0.5,351077.259182,0,0
+seleccion,34,4846,401,5247,1125,74,7.6425,236,2.0,25,10,4.2373,userstories_to_csv,taiga/projects/userstories/services.py,531,5341.019802,1.116883,20650.614302,57,29
+tasks,11,1260,100,1360,301,20,7.3529,69,2,17,3,4.3478,tasks_to_csv,taiga/projects/tasks/services.py,156,1490.821441,1.090909,5749.776143,54,23
+issues,11,1172,94,1266,260,18,7.425,50,2.0,17,4,8.0,IssueViewSet.filters_data,taiga/projects/issues/api.py,183,1192.668909,1.0,4254.705184,48,15
+userstories,12,2414,207,2621,564,36,7.8977,117,2,25,3,2.5641,userstories_to_csv,taiga/projects/userstories/services.py,531,2657.529452,2.0,10646.132975,58,29

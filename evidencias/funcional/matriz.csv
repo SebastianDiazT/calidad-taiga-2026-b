@@ -1,0 +1,16 @@
+﻿tipo,complejidad,cantidad,peso,subtotal_ufc
+EE,simple,5,3,15
+EE,medio,1,4,4
+EE,complejo,0,6,0
+SE,simple,0,4,0
+SE,medio,0,5,0
+SE,complejo,0,7,0
+CE,simple,0,3,0
+CE,medio,3,4,12
+CE,complejo,0,6,0
+FE,simple,0,7,0
+FE,medio,0,10,0
+FE,complejo,0,15,0
+FI,simple,3,5,15
+FI,medio,1,7,7
+FI,complejo,0,10,0
