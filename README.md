@@ -12,6 +12,8 @@ La evaluación general comprende tareas, incidencias e historias de usuario. La 
 |---|---|
 | Consultar el trabajo del grupo | [Informe de 12 páginas](Informe_Taiga.pdf) y [tablero general](Tablero.html) |
 | Preparar la parte de Diaz Ticona Sebastian | [Guía y preguntas de defensa](anexos/Sebastian.md) · [Panel de incidencias](Incidencias.html) · [Matriz de 20 pruebas](evidencias/incidencias/matriz.csv) |
+| Presentar el trabajo | [Presentación](Presentacion_Taiga.pdf) ([PowerPoint](Presentacion_Taiga.pptx)) y [artículo, versión 2](Articulo_v2.pdf) |
+| Preparar la parte de Soncco Mamani Max Junior | [Ediciones simultáneas y mutantes por reglas](aportes/max/README.md) · Tema 6 del [tablero](Tablero.html) · [Corrección propuesta](aportes/max/correccion.patch) |
 | Demostrar la API en vivo | Abrir `Iniciar_demo.cmd` en Windows con el entorno preparado. [Instrucciones y resultados](anexos/Demo.md) |
 | Hacer una revisión propia | Abrir `Revision_personal.cmd`. Los resultados se guardan en una carpeta nueva dentro de `ensayos/`. |
 | Revisar la mejora propuesta | [Refactorización](anexos/Refactor.md) · [Parche](evidencias/refactor/issues.diff) · [Prueba de carga](anexos/Carga.md) |
