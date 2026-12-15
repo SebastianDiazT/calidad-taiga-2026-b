@@ -1,0 +1,244 @@
+id,milestone,status,severity,priority,type,esperado,original,variante
+EQ-001,0,0,0,0,0,delega,delega,delega
+EQ-002,0,0,0,0,1,delega,delega,delega
+EQ-003,0,0,0,0,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-004,0,0,0,1,0,delega,delega,delega
+EQ-005,0,0,0,1,1,delega,delega,delega
+EQ-006,0,0,0,1,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-007,0,0,0,2,0,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-008,0,0,0,2,1,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-009,0,0,0,2,2,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-010,0,0,1,0,0,delega,delega,delega
+EQ-011,0,0,1,0,1,delega,delega,delega
+EQ-012,0,0,1,0,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-013,0,0,1,1,0,delega,delega,delega
+EQ-014,0,0,1,1,1,delega,delega,delega
+EQ-015,0,0,1,1,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-016,0,0,1,2,0,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-017,0,0,1,2,1,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-018,0,0,1,2,2,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-019,0,0,2,0,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-020,0,0,2,0,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-021,0,0,2,0,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-022,0,0,2,1,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-023,0,0,2,1,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-024,0,0,2,1,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-025,0,0,2,2,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-026,0,0,2,2,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-027,0,0,2,2,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-028,0,1,0,0,0,delega,delega,delega
+EQ-029,0,1,0,0,1,delega,delega,delega
+EQ-030,0,1,0,0,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-031,0,1,0,1,0,delega,delega,delega
+EQ-032,0,1,0,1,1,delega,delega,delega
+EQ-033,0,1,0,1,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-034,0,1,0,2,0,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-035,0,1,0,2,1,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-036,0,1,0,2,2,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-037,0,1,1,0,0,delega,delega,delega
+EQ-038,0,1,1,0,1,delega,delega,delega
+EQ-039,0,1,1,0,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-040,0,1,1,1,0,delega,delega,delega
+EQ-041,0,1,1,1,1,delega,delega,delega
+EQ-042,0,1,1,1,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-043,0,1,1,2,0,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-044,0,1,1,2,1,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-045,0,1,1,2,2,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-046,0,1,2,0,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-047,0,1,2,0,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-048,0,1,2,0,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-049,0,1,2,1,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-050,0,1,2,1,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-051,0,1,2,1,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-052,0,1,2,2,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-053,0,1,2,2,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-054,0,1,2,2,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-055,0,2,0,0,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-056,0,2,0,0,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-057,0,2,0,0,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-058,0,2,0,1,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-059,0,2,0,1,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-060,0,2,0,1,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-061,0,2,0,2,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-062,0,2,0,2,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-063,0,2,0,2,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-064,0,2,1,0,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-065,0,2,1,0,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-066,0,2,1,0,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-067,0,2,1,1,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-068,0,2,1,1,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-069,0,2,1,1,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-070,0,2,1,2,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-071,0,2,1,2,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-072,0,2,1,2,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-073,0,2,2,0,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-074,0,2,2,0,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-075,0,2,2,0,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-076,0,2,2,1,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-077,0,2,2,1,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-078,0,2,2,1,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-079,0,2,2,2,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-080,0,2,2,2,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-081,0,2,2,2,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-082,1,0,0,0,0,delega,delega,delega
+EQ-083,1,0,0,0,1,delega,delega,delega
+EQ-084,1,0,0,0,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-085,1,0,0,1,0,delega,delega,delega
+EQ-086,1,0,0,1,1,delega,delega,delega
+EQ-087,1,0,0,1,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-088,1,0,0,2,0,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-089,1,0,0,2,1,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-090,1,0,0,2,2,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-091,1,0,1,0,0,delega,delega,delega
+EQ-092,1,0,1,0,1,delega,delega,delega
+EQ-093,1,0,1,0,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-094,1,0,1,1,0,delega,delega,delega
+EQ-095,1,0,1,1,1,delega,delega,delega
+EQ-096,1,0,1,1,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-097,1,0,1,2,0,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-098,1,0,1,2,1,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-099,1,0,1,2,2,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-100,1,0,2,0,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-101,1,0,2,0,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-102,1,0,2,0,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-103,1,0,2,1,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-104,1,0,2,1,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-105,1,0,2,1,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-106,1,0,2,2,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-107,1,0,2,2,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-108,1,0,2,2,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-109,1,1,0,0,0,delega,delega,delega
+EQ-110,1,1,0,0,1,delega,delega,delega
+EQ-111,1,1,0,0,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-112,1,1,0,1,0,delega,delega,delega
+EQ-113,1,1,0,1,1,delega,delega,delega
+EQ-114,1,1,0,1,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-115,1,1,0,2,0,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-116,1,1,0,2,1,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-117,1,1,0,2,2,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-118,1,1,1,0,0,delega,delega,delega
+EQ-119,1,1,1,0,1,delega,delega,delega
+EQ-120,1,1,1,0,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-121,1,1,1,1,0,delega,delega,delega
+EQ-122,1,1,1,1,1,delega,delega,delega
+EQ-123,1,1,1,1,2,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.,You don't have permissions to set this type to this issue.
+EQ-124,1,1,1,2,0,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-125,1,1,1,2,1,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-126,1,1,1,2,2,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.,You don't have permissions to set this priority to this issue.
+EQ-127,1,1,2,0,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-128,1,1,2,0,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-129,1,1,2,0,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-130,1,1,2,1,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-131,1,1,2,1,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-132,1,1,2,1,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-133,1,1,2,2,0,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-134,1,1,2,2,1,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-135,1,1,2,2,2,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.,You don't have permissions to set this severity to this issue.
+EQ-136,1,2,0,0,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-137,1,2,0,0,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-138,1,2,0,0,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-139,1,2,0,1,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-140,1,2,0,1,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-141,1,2,0,1,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-142,1,2,0,2,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-143,1,2,0,2,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-144,1,2,0,2,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-145,1,2,1,0,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-146,1,2,1,0,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-147,1,2,1,0,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-148,1,2,1,1,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-149,1,2,1,1,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-150,1,2,1,1,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-151,1,2,1,2,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-152,1,2,1,2,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-153,1,2,1,2,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-154,1,2,2,0,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-155,1,2,2,0,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-156,1,2,2,0,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-157,1,2,2,1,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-158,1,2,2,1,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-159,1,2,2,1,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-160,1,2,2,2,0,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-161,1,2,2,2,1,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-162,1,2,2,2,2,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.,You don't have permissions to set this status to this issue.
+EQ-163,2,0,0,0,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-164,2,0,0,0,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-165,2,0,0,0,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-166,2,0,0,1,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-167,2,0,0,1,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-168,2,0,0,1,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-169,2,0,0,2,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-170,2,0,0,2,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-171,2,0,0,2,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-172,2,0,1,0,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-173,2,0,1,0,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-174,2,0,1,0,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-175,2,0,1,1,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-176,2,0,1,1,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-177,2,0,1,1,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-178,2,0,1,2,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-179,2,0,1,2,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-180,2,0,1,2,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-181,2,0,2,0,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-182,2,0,2,0,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-183,2,0,2,0,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-184,2,0,2,1,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-185,2,0,2,1,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-186,2,0,2,1,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-187,2,0,2,2,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-188,2,0,2,2,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-189,2,0,2,2,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-190,2,1,0,0,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-191,2,1,0,0,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-192,2,1,0,0,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-193,2,1,0,1,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-194,2,1,0,1,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-195,2,1,0,1,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-196,2,1,0,2,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-197,2,1,0,2,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-198,2,1,0,2,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-199,2,1,1,0,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-200,2,1,1,0,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-201,2,1,1,0,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-202,2,1,1,1,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-203,2,1,1,1,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-204,2,1,1,1,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-205,2,1,1,2,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-206,2,1,1,2,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-207,2,1,1,2,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-208,2,1,2,0,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-209,2,1,2,0,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-210,2,1,2,0,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-211,2,1,2,1,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-212,2,1,2,1,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-213,2,1,2,1,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-214,2,1,2,2,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-215,2,1,2,2,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-216,2,1,2,2,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-217,2,2,0,0,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-218,2,2,0,0,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-219,2,2,0,0,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-220,2,2,0,1,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-221,2,2,0,1,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-222,2,2,0,1,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-223,2,2,0,2,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-224,2,2,0,2,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-225,2,2,0,2,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-226,2,2,1,0,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-227,2,2,1,0,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-228,2,2,1,0,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-229,2,2,1,1,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-230,2,2,1,1,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-231,2,2,1,1,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-232,2,2,1,2,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-233,2,2,1,2,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-234,2,2,1,2,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-235,2,2,2,0,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-236,2,2,2,0,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-237,2,2,2,0,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-238,2,2,2,1,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-239,2,2,2,1,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-240,2,2,2,1,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-241,2,2,2,2,0,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-242,2,2,2,2,1,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.
+EQ-243,2,2,2,2,2,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.,You don't have permissions to set this sprint to this issue.

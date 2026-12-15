@@ -1,0 +1,42 @@
+{
+  "commit": "ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3",
+  "archivo": "taiga/projects/issues/api.py",
+  "funcion": "IssueViewSet.pre_conditions_on_save",
+  "sha256_original": "4b3af2e9acec4af679550d370f85def2c4d3a663727ab9edcc653f7a24eda072",
+  "sha256_variante": "42249f21c20e2c536df3b1fc46c45e64ad2c3876abebcb5b75aa51d7f692c5f1",
+  "sha256_parche": "b26d693ee93e2dd1724398d9d861e3789aee064d5b41005d1f338206cd6d3ec1",
+  "radon": "6.0.1",
+  "casos_aislados": 243,
+  "delegaciones": 32,
+  "rechazos": 211,
+  "original": {
+    "version": "original",
+    "linea": 159,
+    "fin": 180,
+    "loc": 17,
+    "cc": 11,
+    "op_distintos": 2,
+    "operandos_distintos": 11,
+    "op_totales": 10,
+    "operandos_totales": 20,
+    "volumen": 111.013192,
+    "dificultad": 1.818182,
+    "esfuerzo": 201.842166,
+    "loc_api": 226
+  },
+  "variante": {
+    "version": "variante",
+    "linea": 159,
+    "fin": 172,
+    "loc": 13,
+    "cc": 4,
+    "op_distintos": 2,
+    "operandos_distintos": 3,
+    "op_totales": 2,
+    "operandos_totales": 4,
+    "volumen": 13.931569,
+    "dificultad": 1.333333,
+    "esfuerzo": 18.575425,
+    "loc_api": 222
+  }
+}
