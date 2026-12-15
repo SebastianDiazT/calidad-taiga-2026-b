@@ -1,0 +1,18 @@
+{
+  "inicio": "2026-12-15T01:21:03-05:00",
+  "revision": "ac6755fa83cbeab3e713d4bccaa2530d3fe7e4f3",
+  "python": "3.10.19",
+  "django": "3.2.25",
+  "pytest": "9.0.1",
+  "postgres": "16.2",
+  "sistema": "Windows",
+  "host": "127.0.0.1",
+  "ruta": "/api/v1/issues/1",
+  "esperado": {
+    "id": 1,
+    "project": 1,
+    "status": 1,
+    "version": 1,
+    "subject": "Revisión, equipo de calidad"
+  }
+}
