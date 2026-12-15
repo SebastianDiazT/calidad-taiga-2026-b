@@ -1,0 +1,57 @@
+name: Calidad de Taiga
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      integrar:
+        type: boolean
+        description: Ejecutar también Taiga y PostgreSQL en Windows
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  evidencias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Auditar mediciones y archivos
+        run: python scripts/auditar.py
+
+  integracion:
+    needs: evidencias
+    if: github.event_name == 'workflow_dispatch' && inputs.integrar
+    runs-on: windows-latest
+    timeout-minutes: 35
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Preparar dependencias del laboratorio
+        run: python -m pip install -r scripts/requirements-api.txt
+      - name: Comparar las tres fases con PostgreSQL
+        run: python scripts/ejecutar_incidencias.py --salida ensayos/incidencias
+      - name: Verificar la demostración local sin interfaz
+        run: python scripts/demo.py --autoensayo --salida ensayos/demo.json
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: evidencia-de-integracion
+          path: ensayos/
+          retention-days: 7
+
