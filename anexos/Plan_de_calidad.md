@@ -22,6 +22,8 @@ Se adapta el método GQM de la clase de métricas. Cada objetivo de calidad se v
 
 ## 2. Protocolo de verificación
 
+**Ampliación para incidencias del 15 de diciembre.** Conservar en la nueva referencia los 49 casos originales y los seis contratos. Ejecutar los dos controles complementarios y los [20 criterios IS01–IS20](../scripts/criterios_incidencias.py) en el módulo original y después en la variante. Se exige que pasen los mismos 77 casos y que los códigos HTTP y las poscondiciones de los veinte coincidan con lo esperado. Comparar cobertura de ramas entre las corridas de 55 y 77 casos del mismo código. El cambio de complejidad solo se acepta como candidato a revisión si pasan también los 243 escenarios aislados y se conserva el orden de validación. El [ensayo HTTP concurrente](Carga.md) verifica cero errores de contenido por nivel y registra la variación de los tiempos. No se fijó un umbral temporal para uso concurrente.
+
 **Contrato de la API.** El [código de los casos adicionales](../scripts/test_flujos.py) crea datos sintéticos con una persona administradora, un proyecto y dos estados. La letra identifica tareas (T), incidencias (I) o historias de usuario (U). El número identifica la comprobación. Por ejemplo, I-03 corresponde al cambio de estado de una incidencia.
 
 | Terminación | Operación | Resultado esperado |

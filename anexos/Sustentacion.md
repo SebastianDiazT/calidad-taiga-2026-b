@@ -4,6 +4,8 @@
 
 ## Ensayo de seis minutos
 
+**Actualización del 15 de diciembre.** Para el segundo turno se recomienda la [defensa de integración de incidencias](Sebastian.md), con el [panel de IS01 a IS20](../Incidencias.html) y la [demostración](Demo.md). La explicación de puntos de función de la tabla sirve como alternativa si el docente pregunta por el tamaño funcional.
+
 El tiempo es una propuesta de práctica. Ajusten los turnos a la duración que indique el docente. Cada persona debe mostrar un aporte propio verificable (C6), justificar el método y sus límites (C7) y explicar una decisión con evidencia a la vista (C8). Los tres criterios valen 4 puntos cada uno.
 
 | Turno | Qué mostrar | Qué explicar en voz alta |

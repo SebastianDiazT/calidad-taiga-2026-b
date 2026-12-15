@@ -4,11 +4,43 @@
 
 Ccorimanya Zamata José Luis, Diaz Ticona Sebastian y Soncco Mamani Max Junior.
 
+## Entrega del 15 de diciembre de 2026
+
+La evaluación general comprende tareas, incidencias e historias de usuario. La segunda etapa profundiza en incidencias con veinte validaciones adicionales, dos controles recuperados, una variante refactorizada y una medición HTTP concurrente. El archivo original de Taiga se preserva sin cambios.
+
+| Para qué | Dónde empezar |
+|---|---|
+| Consultar el trabajo del grupo | [Informe de 12 páginas](Informe_Taiga.pdf) y [tablero general](Tablero.html) |
+| Preparar la parte de Diaz Ticona Sebastian | [Guía y preguntas de defensa](anexos/Sebastian.md) · [Panel de incidencias](Incidencias.html) · [Matriz de 20 pruebas](evidencias/incidencias/matriz.csv) |
+| Demostrar la API en vivo | Abrir `Iniciar_demo.cmd` en Windows con el entorno preparado. [Instrucciones y resultados](anexos/Demo.md) |
+| Hacer una revisión propia | Abrir `Revision_personal.cmd`. Los resultados se guardan en una carpeta nueva dentro de `ensayos/`. |
+| Revisar la mejora propuesta | [Refactorización](anexos/Refactor.md) · [Parche](evidencias/refactor/issues.diff) · [Prueba de carga](anexos/Carga.md) |
+
+Desde GitHub descarga el proyecto completo con **Code → Download ZIP**, extráelo y abre los HTML con un navegador. En el equipo de desarrollo la demo ya tiene un entorno de ejecución junto a la carpeta del proyecto. El ZIP transporta el código y los resultados. En otro equipo se preparan las dependencias una vez.
+
+### Preparación rápida de la demo en otra computadora
+
+En Windows de 64 bits con Python 3.10 y acceso a PyPI, extrae el proyecto en una ruta corta. Abre PowerShell junto al README y ejecuta estos comandos. La primera instalación necesita internet. No se requiere instalar PostgreSQL por separado.
+
+~~~powershell
+py -3.10 -m venv ../venv_taiga
+& "../venv_taiga/Scripts/python.exe" -m pip install -r scripts/requirements-api.txt
+& ".\Iniciar_demo.cmd"
+~~~
+
+El lanzador abre una página local después de aplicar las migraciones. Usa **Cerrar sesión** al terminar para descartar la base. El [registro de los seis pasos](evidencias/demo/recorrido.json) y la [captura](evidencias/demo/validaciones.png) permiten explicar la corrida guardada sin iniciar la aplicación.
+
+### Resultados de incidencias
+
+El 15 de diciembre se repitieron 55 casos sobre el original y se añadieron 22. Pasaron 77/77 en ambas versiones. La cobertura del original pasó de 74/116 a 82/116 ramas. La variante tiene 76/110 ramas cubiertas y redujo la complejidad de un método de 11 a 4. En carga se observaron 300 lecturas correctas y un p95 de 937,08 ms con diez clientes. Mantener separados estos resultados del corte general de 188 pruebas. Los 55 casos de referencia ya aparecían en ese corte.
+
+El [flujo de GitHub Actions](.github/workflows/calidad.yml) comprueba las evidencias con cada cambio de la rama principal o solicitud de incorporación. La ejecución manual con la opción `integrar` repite la API y el autoensayo en Windows. Las salidas de esa ejecución se descargan como artefacto y no se escriben en la rama. La etiqueta `referencia-2026-12-14` conserva la entrega previa. La etiqueta del proyecto es independiente del commit del código de Taiga evaluado.
+
 ## Abrir la entrega
 
 Descomprimir el ZIP completo en una carpeta de ruta corta, por ejemplo `C:\CaS`. Abrir [Tablero.html](Tablero.html) en Edge, Chrome o Firefox. Los datos están incorporados en el HTML. No se necesita servidor, internet ni instalar dependencias para exponer. Conservar los subdirectorios para que funcionen los enlaces a las evidencias.
 
-- [Informe técnico de diez páginas](Informe_Taiga.pdf). Caso, método, resultados, análisis de fallos y decisión de aceptación.
+- [Informe técnico de doce páginas](Informe_Taiga.pdf). Caso, método, resultados, análisis de fallos, decisión de aceptación y estudio de incidencias.
 - [Propuesta de artículo](Articulo.pdf). Comparación de dos conjuntos con cobertura total de las mismas 58 ramas y distinta sensibilidad a mutaciones.
 - [Plan de calidad](anexos/Plan_de_calidad.md) y [trazabilidad](evidencias/integracion/trazabilidad.csv). Criterios de aceptación y 18 casos con su resultado.
 - [Método estático](anexos/Metodo_estatico.md), [tamaño funcional](anexos/Tamano_funcional.md) y [ensayo aislado](anexos/Pruebas_aisladas.md). Definiciones, fórmulas, selección y límites.
@@ -32,10 +64,10 @@ La revisión [ac6755f](https://github.com/taigaio/taiga-back/tree/ac6755fa83cbea
 
 ## Verificar los resultados sin instalar bibliotecas
 
-Desde la carpeta que contiene este archivo, con Python 3.10 o posterior, ejecutar el siguiente comando. Solo lee el ZIP y los informes. Calcula las huellas de los 527 archivos, contrasta las métricas y verifica JUnit, los tiempos y el tablero.
+Desde la carpeta que contiene este archivo, con Python 3.10 o posterior, ejecutar el siguiente comando. Calcula las huellas de los 527 archivos, contrasta métricas, JUnit, tiempos y paneles, y vuelve a probar en memoria las 243 combinaciones aisladas de la refactorización. La auditoría no inicia un servidor.
 
 ```powershell
-python scripts/verificar.py
+python scripts/auditar.py
 ```
 
 ## Reproducir en Windows
@@ -80,11 +112,12 @@ La primera opción ejecuta una prueba de arranque. La ejecución principal inclu
 ```powershell
 & $medir scripts/resumir_api.py
 & $medir scripts/tablero.py
-& $medir scripts/verificar.py
+& $medir scripts/panel_incidencias.py
+& $medir scripts/auditar.py
 & $medir scripts/publicar.py
 ```
 
-Para recalcular el resumen o el tablero exclusivamente desde las evidencias guardadas bastan los tres primeros comandos con Python estándar. El generador PDF usa ReportLab, las fuentes de Windows y los resultados de este estudio. La narrativa y las decisiones de los documentos corresponden al corte original. Revisarlas antes de publicar otro corte. Los archivos XML de pytest conservan el identificador del caso, su estado, su fecha de ejecución y su duración. Se sustituyó el nombre del equipo por «laboratorio» en las copias distribuidas.
+Para recalcular los paneles y el resumen desde las evidencias guardadas bastan los cuatro primeros comandos con Python estándar. El generador PDF usa ReportLab, las fuentes de Windows y los resultados de este estudio. La narrativa y las decisiones de los documentos corresponden a los cortes publicados. Revisarlas antes de publicar otro corte. Los archivos XML de pytest conservan el identificador del caso, su estado, su fecha de ejecución y su duración. Se sustituyó el nombre del equipo por «laboratorio» en las copias distribuidas.
 
 ## Alcance académico
 

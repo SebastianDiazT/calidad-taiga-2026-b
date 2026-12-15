@@ -70,7 +70,9 @@ body,p,h1,h2,h3{margin:0}
 header{background:var(--ink);color:white;padding:28px 0 25px;border-top:5px solid #50ceb0}
 .brand,.heading,nav,.legend,.controls,.links,.row,.subhead,.scope{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .brand,.subhead,.kicker,.tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px}
-.brand,.tag{color:#99dccf}
+.brand,.tag,header a{color:#99dccf}
+header a{text-underline-offset:4px}
+@media print{header a{display:none}}
 nav{justify-content:flex-start;gap:7px}
 h1{font:normal clamp(32px,4.3vw,54px)/1.13 Georgia,serif;letter-spacing:-1.3px;margin:15px 0 10px}
 header p{color:#dbeae8;max-width:800px}
@@ -196,7 +198,7 @@ details p{margin:9px 0}
 </head>
 <body>
 <header><div class="wrap">
-<div class="brand"><span>Calidad de Software &nbsp; / &nbsp; Evaluación de producto</span><span class="tag" id="revision"></span></div>
+<div class="brand"><span>Calidad de Software &nbsp; / &nbsp; Evaluación de producto</span><a href="Incidencias.html">Pruebas de incidencias &nbsp; →</a><span class="tag" id="revision"></span></div>
 <h1>Calidad del backend de Taiga</h1>
 <p id="contexto"></p></div></header>
 <div class="wrap controls">
